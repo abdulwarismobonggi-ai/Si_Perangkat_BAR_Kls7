@@ -175,11 +175,11 @@
       <div class="p-3 border-b border-slate-100">
         <button onclick="navigateTo('dashboard')" id="nav-dashboard" class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-madrasah-50 text-madrasah-800 border border-madrasah-200">
           <i data-lucide="layout-grid" class="w-4 h-4 text-madrasah-600"></i>
-          <span>Beranda (18 Menu Utama)</span>
+          <span>Beranda (19 Menu Utama)</span>
         </button>
       </div>
 
-      <!-- 18 Menu List -->
+      <!-- 19 Menu List -->
       <nav id="sidebar-menu" class="flex-1 overflow-y-auto p-3 space-y-1">
         <!-- Populated by JS -->
       </nav>
@@ -208,7 +208,7 @@
             <div class="flex items-center gap-2 text-xs text-slate-500">
               <button onclick="navigateTo('dashboard')" class="hover:text-madrasah-700 font-medium">Beranda</button>
               <span>/</span>
-              <span id="breadcrumb-current" class="text-madrasah-700 font-semibold truncate">Dashboard 18 Perangkat</span>
+              <span id="breadcrumb-current" class="text-madrasah-700 font-semibold truncate">Dashboard 19 Perangkat</span>
             </div>
             <h2 id="page-title" class="text-base sm:text-lg font-bold text-slate-800 truncate">Satu Aplikasi, Dari ATP Sampai Rapor</h2>
           </div>
@@ -251,13 +251,13 @@
     // =========================================================================
     // 1. STATE MANAGEMENT & LOCAL STORAGE
     // =========================================================================
-    const STORAGE_KEY = 'mtsn3_gorontalo_arab7_genap2027_v2';
+    const STORAGE_KEY = 'mtsn3_gorontalo_arab7_genap2027_v3';
 
     const DEFAULT_STATE = {
       activeModule: 'dashboard',
       activeClass: '7A',
-      selectedBab: 'bab4', // bab4 or bab5
-      selectedMaharahStep: 'all', // all, m1, m2, m3, m4, m5, m6
+      selectedBab: 'bab4',
+      selectedMaharahStep: 'all',
       selectedQuizBab: 'bab4',
       selectedSTSOrSAS: 'sts',
       selectedPresensiMonth: 'Januari 2027',
@@ -291,209 +291,209 @@
       classes: ['7A', '7B', '7C', '7D', '7E', '7F', '7G'],
       students: {
         '7A': [
-          { id: 701, nisn: '7A-01', nama: 'Abdul Djalil Hinelo', jk: 'L', istima: 90, kalam: 88, qiraah: 89, kitabah: 85, uh1: 89, uh2: 86, sts: 85, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 702, nisn: '7A-02', nama: 'Abd. Hakim Buheli', jk: 'L', istima: 85, kalam: 88, qiraah: 86, kitabah: 82, uh1: 86, uh2: 84, sts: 82, sas: 84, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
+          { id: 701, nisn: '7A-01', nama: 'Abdul Djalil Hinelo', jk: 'L', istima: 90, kalam: 88, qiraah: 89, kitabah: 85, uh1: 89, uh2: 86, sts: 85, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 722, nisn: '7A-22', nama: 'Adelia Wumu', jk: 'P', istima: 90, kalam: 88, qiraah: 89, kitabah: 80, uh1: 89, uh2: 85, sts: 84, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 723, nisn: '7A-23', nama: 'AdeliaPutri Yahya', jk: 'P', istima: 85, kalam: 85, qiraah: 85, kitabah: 80, uh1: 85, uh2: 83, sts: 82, sas: 84, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 727, nisn: '7A-27', nama: 'Azzahra Merinka Rachman', jk: 'P', istima: 90, kalam: 85, qiraah: 87, kitabah: 85, uh1: 87, uh2: 86, sts: 85, sas: 87, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 703, nisn: '7A-03', nama: 'Elfatah Arya P Sian Sugito', jk: 'L', istima: 80, kalam: 85, qiraah: 82, kitabah: 76, uh1: 82, uh2: 80, sts: 78, sas: 80, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
           { id: 704, nisn: '7A-04', nama: 'Ervito Alifiandr Agan', jk: 'L', istima: 100, kalam: 95, qiraah: 97, kitabah: 90, uh1: 97, uh2: 94, sts: 92, sas: 94, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 705, nisn: '7A-05', nama: 'Fahri Lamusu', jk: 'L', istima: 80, kalam: 85, qiraah: 82, kitabah: 80, uh1: 82, uh2: 81, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 706, nisn: '7A-06', nama: 'Fajar Athari Bilondatu', jk: 'L', istima: 80, kalam: 85, qiraah: 82, kitabah: 78, uh1: 82, uh2: 80, sts: 78, sas: 80, hadir: 21, sakit: 2, izin: 0, alpa: 0 },
+          { id: 724, nisn: '7A-24', nama: 'Khansa Aurora Kuki', jk: 'P', istima: 90, kalam: 92, qiraah: 91, kitabah: 86, uh1: 91, uh2: 89, sts: 88, sas: 90, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 725, nisn: '7A-25', nama: 'Khumayira Nur Said', jk: 'P', istima: 88, kalam: 85, qiraah: 86, kitabah: 85, uh1: 86, uh2: 85, sts: 84, sas: 86, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
+          { id: 726, nisn: '7A-26', nama: 'Klara Niko Batena', jk: 'P', istima: 90, kalam: 88, qiraah: 89, kitabah: 90, uh1: 89, uh2: 89, sts: 87, sas: 89, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 707, nisn: '7A-07', nama: 'Moh. Aril Ramadhani Pidu', jk: 'L', istima: 80, kalam: 78, qiraah: 79, kitabah: 80, uh1: 79, uh2: 80, sts: 78, sas: 80, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
           { id: 708, nisn: '7A-08', nama: 'Moh. Haykal Buloto', jk: 'L', istima: 82, kalam: 85, qiraah: 83, kitabah: 78, uh1: 83, uh2: 81, sts: 79, sas: 81, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 709, nisn: '7A-09', nama: 'Muh. Bilal Modjo', jk: 'L', istima: 90, kalam: 90, qiraah: 90, kitabah: 90, uh1: 90, uh2: 89, sts: 88, sas: 90, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 710, nisn: '7A-10', nama: 'Nandito Ferhald Suryanto', jk: 'L', istima: 85, kalam: 88, qiraah: 86, kitabah: 80, uh1: 86, uh2: 83, sts: 82, sas: 84, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
-          { id: 711, nisn: '7A-11', nama: 'Nazril Usman', jk: 'L', istima: 88, kalam: 85, qiraah: 86, kitabah: 80, uh1: 86, uh2: 84, sts: 82, sas: 85, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 712, nisn: '7A-12', nama: 'Raka Gusti Igiasi Tadulo', jk: 'L', istima: 80, kalam: 80, qiraah: 80, kitabah: 75, uh1: 80, uh2: 78, sts: 76, sas: 78, hadir: 21, sakit: 1, izin: 0, alpa: 1 },
-          { id: 713, nisn: '7A-13', nama: "Nur'ain Zaskia Alimun", jk: 'P', istima: 90, kalam: 89, qiraah: 89, kitabah: 90, uh1: 89, uh2: 89, sts: 88, sas: 90, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 714, nisn: '7A-14', nama: "Nur'ain Azzahra Mahmud", jk: 'P', istima: 88, kalam: 90, qiraah: 89, kitabah: 80, uh1: 89, uh2: 85, sts: 84, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 715, nisn: '7A-15', nama: 'Nurhapsyifa Suwandi', jk: 'P', istima: 90, kalam: 87, qiraah: 88, kitabah: 88, uh1: 88, uh2: 86, sts: 86, sas: 88, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 716, nisn: '7A-16', nama: 'Sartin Parmin', jk: 'P', istima: 85, kalam: 85, qiraah: 85, kitabah: 78, uh1: 85, uh2: 82, sts: 80, sas: 82, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
-          { id: 717, nisn: '7A-17', nama: 'Shahira Bachtiar', jk: 'P', istima: 80, kalam: 82, qiraah: 81, kitabah: 85, uh1: 81, uh2: 82, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 718, nisn: '7A-18', nama: 'Mulia Saputri Koki', jk: 'P', istima: 80, kalam: 84, qiraah: 82, kitabah: 85, uh1: 82, uh2: 83, sts: 81, sas: 83, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 719, nisn: '7A-19', nama: 'Musdalifah Husuna', jk: 'P', istima: 85, kalam: 88, qiraah: 86, kitabah: 85, uh1: 86, uh2: 85, sts: 84, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 720, nisn: '7A-20', nama: 'Mutia Latifa Gafar', jk: 'P', istima: 90, kalam: 86, qiraah: 88, kitabah: 80, uh1: 88, uh2: 84, sts: 83, sas: 85, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
           { id: 721, nisn: '7A-21', nama: 'Nabila Puti Aliysia', jk: 'P', istima: 90, kalam: 85, qiraah: 87, kitabah: 95, uh1: 87, uh2: 90, sts: 88, sas: 90, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 722, nisn: '7A-22', nama: 'Adelia Wumu', jk: 'P', istima: 90, kalam: 88, qiraah: 89, kitabah: 80, uh1: 89, uh2: 85, sts: 84, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 723, nisn: '7A-23', nama: 'AdeliaPutri Yahya', jk: 'P', istima: 85, kalam: 85, qiraah: 85, kitabah: 80, uh1: 85, uh2: 83, sts: 82, sas: 84, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 724, nisn: '7A-24', nama: 'Khansa Aurora Kuki', jk: 'P', istima: 90, kalam: 92, qiraah: 91, kitabah: 86, uh1: 91, uh2: 89, sts: 88, sas: 90, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 725, nisn: '7A-25', nama: 'Khumayira Nur Said', jk: 'P', istima: 88, kalam: 85, qiraah: 86, kitabah: 85, uh1: 86, uh2: 85, sts: 84, sas: 86, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
-          { id: 726, nisn: '7A-26', nama: 'Klara Niko Batena', jk: 'P', istima: 90, kalam: 88, qiraah: 89, kitabah: 90, uh1: 89, uh2: 89, sts: 87, sas: 89, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 727, nisn: '7A-27', nama: 'Azzahra Merinka Rachman', jk: 'P', istima: 90, kalam: 85, qiraah: 87, kitabah: 85, uh1: 87, uh2: 86, sts: 85, sas: 87, hadir: 23, sakit: 0, izin: 0, alpa: 0 }
+          { id: 710, nisn: '7A-10', nama: 'Nandito Ferhald Suryanto', jk: 'L', istima: 85, kalam: 88, qiraah: 86, kitabah: 80, uh1: 86, uh2: 83, sts: 82, sas: 84, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
+          { id: 711, nisn: '7A-11', nama: 'Nazril Usman', jk: 'L', istima: 88, kalam: 85, qiraah: 86, kitabah: 80, uh1: 86, uh2: 84, sts: 82, sas: 85, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 714, nisn: '7A-14', nama: "Nur'ain Azzahra Mahmud", jk: 'P', istima: 88, kalam: 90, qiraah: 89, kitabah: 80, uh1: 89, uh2: 85, sts: 84, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 713, nisn: '7A-13', nama: "Nur'ain Zaskia Alimun", jk: 'P', istima: 90, kalam: 89, qiraah: 89, kitabah: 90, uh1: 89, uh2: 89, sts: 88, sas: 90, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 715, nisn: '7A-15', nama: 'Nurhapsyifa Suwandi', jk: 'P', istima: 90, kalam: 87, qiraah: 88, kitabah: 88, uh1: 88, uh2: 86, sts: 86, sas: 88, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 712, nisn: '7A-12', nama: 'Raka Gusti Igiasi Tadulo', jk: 'L', istima: 80, kalam: 80, qiraah: 80, kitabah: 75, uh1: 80, uh2: 78, sts: 76, sas: 78, hadir: 21, sakit: 1, izin: 0, alpa: 1 },
+          { id: 716, nisn: '7A-16', nama: 'Sartin Parmin', jk: 'P', istima: 85, kalam: 85, qiraah: 85, kitabah: 78, uh1: 85, uh2: 82, sts: 80, sas: 82, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
+          { id: 717, nisn: '7A-17', nama: 'Shahira Bachtiar', jk: 'P', istima: 80, kalam: 82, qiraah: 81, kitabah: 85, uh1: 81, uh2: 82, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 }
         ],
         '7B': [
-          { id: 7201, nisn: '1234501', nama: 'Muh. Dwi Putra Jafri', jk: 'L', istima: 80, kalam: 80, qiraah: 80, kitabah: 80, uh1: 80, uh2: 79, sts: 78, sas: 80, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7202, nisn: '1234502', nama: 'Fadil Putra Pradana', jk: 'L', istima: 80, kalam: 82, qiraah: 81, kitabah: 80, uh1: 81, uh2: 80, sts: 80, sas: 81, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7203, nisn: '7B-03', nama: 'Muh. Fajar Anugrah Ointu', jk: 'L', istima: 80, kalam: 82, qiraah: 81, kitabah: 80, uh1: 81, uh2: 79, sts: 78, sas: 80, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
-          { id: 7204, nisn: '7B-04', nama: 'Moh. Farhan A. Bakari', jk: 'L', istima: 90, kalam: 82, qiraah: 86, kitabah: 80, uh1: 86, uh2: 82, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7216, nisn: '7B-16', nama: 'Aina Anandia Putri R Ali', jk: 'P', istima: 85, kalam: 85, qiraah: 85, kitabah: 80, uh1: 85, uh2: 82, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7217, nisn: '7B-17', nama: 'Aira Naila Artarnasyam', jk: 'P', istima: 80, kalam: 85, qiraah: 82, kitabah: 80, uh1: 82, uh2: 80, sts: 79, sas: 81, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
+          { id: 7218, nisn: '7B-18', nama: 'Aisya Nur Atalia Yahya', jk: 'P', istima: 80, kalam: 90, qiraah: 85, kitabah: 80, uh1: 85, uh2: 82, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7228, nisn: '7B-28', nama: 'Aura Latisa Aqweena S.S', jk: 'P', istima: 80, kalam: 80, qiraah: 80, kitabah: 80, uh1: 80, uh2: 79, sts: 78, sas: 80, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7205, nisn: '7B-05', nama: 'Fadil Muh. Batalipu', jk: 'L', istima: 80, kalam: 80, qiraah: 80, kitabah: 80, uh1: 80, uh2: 79, sts: 78, sas: 80, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
+          { id: 7202, nisn: '1234502', nama: 'Fadil Putra Pradana', jk: 'L', istima: 80, kalam: 82, qiraah: 81, kitabah: 80, uh1: 81, uh2: 80, sts: 80, sas: 81, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7206, nisn: '7B-06', nama: 'Fahmi Ismail M. Hasan', jk: 'L', istima: 80, kalam: 80, qiraah: 80, kitabah: 80, uh1: 80, uh2: 79, sts: 78, sas: 80, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7207, nisn: '7B-07', nama: 'Rajif Putra Regu', jk: 'L', istima: 80, kalam: 90, qiraah: 85, kitabah: 80, uh1: 85, uh2: 82, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7208, nisn: '7B-08', nama: 'Ramdan Ismail', jk: 'L', istima: 80, kalam: 80, qiraah: 80, kitabah: 80, uh1: 80, uh2: 79, sts: 78, sas: 80, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
-          { id: 7209, nisn: '7B-09', nama: 'Syawal Ali', jk: 'L', istima: 80, kalam: 80, qiraah: 80, kitabah: 80, uh1: 80, uh2: 79, sts: 78, sas: 80, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7225, nisn: '7B-25', nama: 'Maringka Maharani Buka', jk: 'P', istima: 85, kalam: 80, qiraah: 82, kitabah: 80, uh1: 82, uh2: 80, sts: 79, sas: 81, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7226, nisn: '7B-26', nama: 'Marsya Maram', jk: 'P', istima: 80, kalam: 90, qiraah: 85, kitabah: 80, uh1: 85, uh2: 82, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7227, nisn: '7B-27', nama: 'Maryam Ismail Karim', jk: 'P', istima: 80, kalam: 80, qiraah: 80, kitabah: 80, uh1: 80, uh2: 79, sts: 78, sas: 80, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
+          { id: 7204, nisn: '7B-04', nama: 'Moh. Farhan A. Bakari', jk: 'L', istima: 90, kalam: 82, qiraah: 86, kitabah: 80, uh1: 86, uh2: 82, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7210, nisn: '7B-10', nama: 'Muh. Alif Dunggio', jk: 'L', istima: 85, kalam: 80, qiraah: 82, kitabah: 80, uh1: 82, uh2: 80, sts: 79, sas: 81, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7211, nisn: '7B-11', nama: 'Muh. Bilal Pratama', jk: 'L', istima: 90, kalam: 80, qiraah: 85, kitabah: 80, uh1: 85, uh2: 81, sts: 80, sas: 82, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
+          { id: 7201, nisn: '1234501', nama: 'Muh. Dwi Putra Jafri', jk: 'L', istima: 80, kalam: 80, qiraah: 80, kitabah: 80, uh1: 80, uh2: 79, sts: 78, sas: 80, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7203, nisn: '7B-03', nama: 'Muh. Fajar Anugrah Ointu', jk: 'L', istima: 80, kalam: 82, qiraah: 81, kitabah: 80, uh1: 81, uh2: 79, sts: 78, sas: 80, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
           { id: 7212, nisn: '7B-12', nama: 'Muh. Saiful Noho', jk: 'L', istima: 85, kalam: 82, qiraah: 83, kitabah: 80, uh1: 83, uh2: 81, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7213, nisn: '7B-13', nama: 'Nadin Azzahra Bakari', jk: 'P', istima: 85, kalam: 82, qiraah: 83, kitabah: 80, uh1: 83, uh2: 81, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7214, nisn: '7B-14', nama: 'Nadifa Aulia Mahadjani', jk: 'P', istima: 95, kalam: 85, qiraah: 90, kitabah: 80, uh1: 90, uh2: 84, sts: 84, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7215, nisn: '7B-15', nama: 'Nafiza Magfira Djibu', jk: 'P', istima: 80, kalam: 90, qiraah: 85, kitabah: 80, uh1: 85, uh2: 82, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7216, nisn: '7B-16', nama: 'Aina Anandia Putri R Ali', jk: 'P', istima: 85, kalam: 85, qiraah: 85, kitabah: 80, uh1: 85, uh2: 82, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7217, nisn: '7B-17', nama: 'Aira Naila Artarnasyam', jk: 'P', istima: 80, kalam: 85, qiraah: 82, kitabah: 80, uh1: 82, uh2: 80, sts: 79, sas: 81, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
-          { id: 7218, nisn: '7B-18', nama: 'Aisya Nur Atalia Yahya', jk: 'P', istima: 80, kalam: 90, qiraah: 85, kitabah: 80, uh1: 85, uh2: 82, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7219, nisn: '7B-19', nama: 'NursaQidah P. Padang', jk: 'P', istima: 80, kalam: 85, qiraah: 82, kitabah: 88, uh1: 82, uh2: 84, sts: 82, sas: 84, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7220, nisn: '7B-20', nama: 'Nurul Sahnaz A.F Hilumalo', jk: 'P', istima: 80, kalam: 90, qiraah: 85, kitabah: 80, uh1: 85, uh2: 82, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7221, nisn: '7B-21', nama: 'Nuzrul Fida Lahiyali', jk: 'P', istima: 80, kalam: 90, qiraah: 85, kitabah: 80, uh1: 85, uh2: 82, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7207, nisn: '7B-07', nama: 'Rajif Putra Regu', jk: 'L', istima: 80, kalam: 90, qiraah: 85, kitabah: 80, uh1: 85, uh2: 82, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7208, nisn: '7B-08', nama: 'Ramdan Ismail', jk: 'L', istima: 80, kalam: 80, qiraah: 80, kitabah: 80, uh1: 80, uh2: 79, sts: 78, sas: 80, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
           { id: 7222, nisn: '7B-22', nama: 'Sri Jubaida Uno', jk: 'P', istima: 80, kalam: 80, qiraah: 80, kitabah: 80, uh1: 80, uh2: 79, sts: 78, sas: 80, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
           { id: 7223, nisn: '7B-23', nama: 'Syafira Puyri Samadi', jk: 'P', istima: 80, kalam: 80, qiraah: 80, kitabah: 80, uh1: 80, uh2: 79, sts: 78, sas: 80, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7224, nisn: '7B-24', nama: 'Syafira Y Jafar', jk: 'P', istima: 80, kalam: 90, qiraah: 85, kitabah: 80, uh1: 85, uh2: 82, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7225, nisn: '7B-25', nama: 'Maringka Maharani Buka', jk: 'P', istima: 85, kalam: 80, qiraah: 82, kitabah: 80, uh1: 82, uh2: 80, sts: 79, sas: 81, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7226, nisn: '7B-26', nama: 'Marsya Maram', jk: 'P', istima: 80, kalam: 90, qiraah: 85, kitabah: 80, uh1: 85, uh2: 82, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7227, nisn: '7B-27', nama: 'Maryam Ismail Karim', jk: 'P', istima: 80, kalam: 80, qiraah: 80, kitabah: 80, uh1: 80, uh2: 79, sts: 78, sas: 80, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
-          { id: 7228, nisn: '7B-28', nama: 'Aura Latisa Aqweena S.S', jk: 'P', istima: 80, kalam: 80, qiraah: 80, kitabah: 80, uh1: 80, uh2: 79, sts: 78, sas: 80, hadir: 23, sakit: 0, izin: 0, alpa: 0 }
+          { id: 7209, nisn: '7B-09', nama: 'Syawal Ali', jk: 'L', istima: 80, kalam: 80, qiraah: 80, kitabah: 80, uh1: 80, uh2: 79, sts: 78, sas: 80, hadir: 23, sakit: 0, izin: 0, alpa: 0 }
         ],
         '7C': [
-          { id: 7301, nisn: '1234501', nama: 'Muh. Khairul Azzam Ardjaja', jk: 'L', istima: 85, kalam: 90, qiraah: 87, kitabah: 85, uh1: 87, uh2: 86, sts: 85, sas: 87, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7328, nisn: '7C-28', nama: 'Adelia Mahmud', jk: 'P', istima: 80, kalam: 85, qiraah: 82, kitabah: 82, uh1: 82, uh2: 82, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7312, nisn: '7C-12', nama: 'Afaf Ramadhani Asy Syaima', jk: 'P', istima: 95, kalam: 100, qiraah: 97, kitabah: 95, uh1: 97, uh2: 93, sts: 92, sas: 94, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7314, nisn: '7C-14', nama: 'Afika Inara Ayunda Alayya', jk: 'P', istima: 75, kalam: 80, qiraah: 77, kitabah: 85, uh1: 77, uh2: 81, sts: 79, sas: 81, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7313, nisn: '7C-13', nama: 'Afika Pratiwi A.Tomelo', jk: 'P', istima: 75, kalam: 88, qiraah: 81, kitabah: 90, uh1: 81, uh2: 85, sts: 82, sas: 84, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7316, nisn: '7C-16', nama: 'Afni Aulia Kasim', jk: 'P', istima: 80, kalam: 90, qiraah: 85, kitabah: 90, uh1: 85, uh2: 87, sts: 84, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7302, nisn: '1234502', nama: 'Alfat Muh. Ulkiba', jk: 'L', istima: 75, kalam: 85, qiraah: 80, kitabah: 80, uh1: 80, uh2: 80, sts: 78, sas: 80, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
           { id: 7303, nisn: '7C-03', nama: 'Ali Yahya Mawardi', jk: 'L', istima: 80, kalam: 80, qiraah: 80, kitabah: 80, uh1: 80, uh2: 80, sts: 78, sas: 80, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7304, nisn: '7C-04', nama: 'Alif Dj. Nani', jk: 'L', istima: 75, kalam: 80, qiraah: 77, kitabah: 75, uh1: 77, uh2: 75, sts: 74, sas: 76, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
-          { id: 7305, nisn: '7C-05', nama: 'Syean Abizar Bakri', jk: 'L', istima: 72, kalam: 75, qiraah: 74, kitabah: 75, uh1: 74, uh2: 75, sts: 73, sas: 75, hadir: 21, sakit: 1, izin: 1, alpa: 0 },
-          { id: 7306, nisn: '7C-06', nama: 'Muh. Rangga Bumulo', jk: 'L', istima: 80, kalam: 78, qiraah: 79, kitabah: 78, uh1: 79, uh2: 77, sts: 76, sas: 78, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7321, nisn: '7C-21', nama: 'Anisa Idrus', jk: 'P', istima: 78, kalam: 80, qiraah: 79, kitabah: 75, uh1: 79, uh2: 77, sts: 76, sas: 78, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7323, nisn: '7C-23', nama: 'Aqila Daud', jk: 'P', istima: 80, kalam: 80, qiraah: 80, kitabah: 80, uh1: 80, uh2: 80, sts: 79, sas: 81, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7327, nisn: '7C-27', nama: 'Gadira Arisah', jk: 'P', istima: 80, kalam: 80, qiraah: 80, kitabah: 80, uh1: 80, uh2: 80, sts: 78, sas: 80, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
+          { id: 7322, nisn: '7C-22', nama: 'Hajriaty Hapsa Arif', jk: 'P', istima: 88, kalam: 100, qiraah: 94, kitabah: 90, uh1: 94, uh2: 91, sts: 90, sas: 92, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7307, nisn: '7C-07', nama: 'Moh. Abizar Sun Lasoma', jk: 'L', istima: 90, kalam: 75, qiraah: 82, kitabah: 85, uh1: 82, uh2: 83, sts: 81, sas: 83, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7308, nisn: '7C-08', nama: 'Ziar Fikri S. Katili', jk: 'L', istima: 80, kalam: 85, qiraah: 82, kitabah: 80, uh1: 82, uh2: 79, sts: 78, sas: 80, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
-          { id: 7309, nisn: '7C-09', nama: 'Muh. Khairil bachreazy', jk: 'L', istima: 80, kalam: 75, qiraah: 77, kitabah: 75, uh1: 77, uh2: 75, sts: 74, sas: 76, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7310, nisn: '7C-10', nama: 'Moh. Rivaldi Antu', jk: 'L', istima: 88, kalam: 75, qiraah: 81, kitabah: 80, uh1: 81, uh2: 80, sts: 79, sas: 81, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7311, nisn: '7C-11', nama: 'Moh. Suryadi Bagou', jk: 'L', istima: 75, kalam: 90, qiraah: 82, kitabah: 80, uh1: 82, uh2: 81, sts: 80, sas: 82, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
-          { id: 7312, nisn: '7C-12', nama: 'Afaf Ramadhani Asy Syaima', jk: 'P', istima: 95, kalam: 100, qiraah: 97, kitabah: 95, uh1: 97, uh2: 93, sts: 92, sas: 94, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7313, nisn: '7C-13', nama: 'Afika Pratiwi A.Tomelo', jk: 'P', istima: 75, kalam: 88, qiraah: 81, kitabah: 90, uh1: 81, uh2: 85, sts: 82, sas: 84, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7314, nisn: '7C-14', nama: 'Afika Inara Ayunda Alayya', jk: 'P', istima: 75, kalam: 80, qiraah: 77, kitabah: 85, uh1: 77, uh2: 81, sts: 79, sas: 81, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7315, nisn: '7C-15', nama: 'St. Khumairah Abas', jk: 'P', istima: 80, kalam: 85, qiraah: 82, kitabah: 90, uh1: 82, uh2: 86, sts: 83, sas: 85, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7316, nisn: '7C-16', nama: 'Afni Aulia Kasim', jk: 'P', istima: 80, kalam: 90, qiraah: 85, kitabah: 90, uh1: 85, uh2: 87, sts: 84, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7317, nisn: '7C-17', nama: 'Sri Alifah Dawali', jk: 'P', istima: 80, kalam: 88, qiraah: 84, kitabah: 85, uh1: 84, uh2: 84, sts: 82, sas: 84, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7309, nisn: '7C-09', nama: 'Muh. Khairil bachreazy', jk: 'L', istima: 80, kalam: 75, qiraah: 77, kitabah: 75, uh1: 77, uh2: 75, sts: 74, sas: 76, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7301, nisn: '1234501', nama: 'Muh. Khairul Azzam Ardjaja', jk: 'L', istima: 85, kalam: 90, qiraah: 87, kitabah: 85, uh1: 87, uh2: 86, sts: 85, sas: 87, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7306, nisn: '7C-06', nama: 'Muh. Rangga Bumulo', jk: 'L', istima: 80, kalam: 78, qiraah: 79, kitabah: 78, uh1: 79, uh2: 77, sts: 76, sas: 78, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7324, nisn: '7C-24', nama: 'Mukmin Abas Giu', jk: 'L', istima: 85, kalam: 80, qiraah: 82, kitabah: 85, uh1: 82, uh2: 81, sts: 80, sas: 82, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
+          { id: 7326, nisn: '7C-26', nama: 'Nafla Syaqira Prasetia', jk: 'P', istima: 80, kalam: 85, qiraah: 82, kitabah: 85, uh1: 82, uh2: 81, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7320, nisn: '7C-20', nama: 'Nazifah Astila Rahma Karim', jk: 'P', istima: 78, kalam: 80, qiraah: 79, kitabah: 90, uh1: 79, uh2: 84, sts: 80, sas: 82, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
           { id: 7318, nisn: '7C-18', nama: 'Pratishta Rayadinata', jk: 'P', istima: 80, kalam: 90, qiraah: 85, kitabah: 90, uh1: 85, uh2: 87, sts: 84, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7319, nisn: '7C-19', nama: 'Putri Salsabila Pongoliu', jk: 'P', istima: 80, kalam: 88, qiraah: 84, kitabah: 88, uh1: 84, uh2: 86, sts: 83, sas: 85, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7320, nisn: '7C-20', nama: 'Nazifah Astila Rahma Karim', jk: 'P', istima: 78, kalam: 80, qiraah: 79, kitabah: 90, uh1: 79, uh2: 84, sts: 80, sas: 82, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
-          { id: 7321, nisn: '7C-21', nama: 'Anisa Idrus', jk: 'P', istima: 78, kalam: 80, qiraah: 79, kitabah: 75, uh1: 79, uh2: 77, sts: 76, sas: 78, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7322, nisn: '7C-22', nama: 'Hajriaty Hapsa Arif', jk: 'P', istima: 88, kalam: 100, qiraah: 94, kitabah: 90, uh1: 94, uh2: 91, sts: 90, sas: 92, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7323, nisn: '7C-23', nama: 'Aqila Daud', jk: 'P', istima: 80, kalam: 80, qiraah: 80, kitabah: 80, uh1: 80, uh2: 80, sts: 79, sas: 81, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7324, nisn: '7C-24', nama: 'Mukmin Abas Giu', jk: 'L', istima: 85, kalam: 80, qiraah: 82, kitabah: 85, uh1: 82, uh2: 81, sts: 80, sas: 82, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
           { id: 7325, nisn: '7C-25', nama: 'Sakira Ajahra', jk: 'P', istima: 80, kalam: 80, qiraah: 80, kitabah: 80, uh1: 80, uh2: 80, sts: 79, sas: 81, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7326, nisn: '7C-26', nama: 'Nafla Syaqira Prasetia', jk: 'P', istima: 80, kalam: 85, qiraah: 82, kitabah: 85, uh1: 82, uh2: 81, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7327, nisn: '7C-27', nama: 'Gadira Arisah', jk: 'P', istima: 80, kalam: 80, qiraah: 80, kitabah: 80, uh1: 80, uh2: 80, sts: 78, sas: 80, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
-          { id: 7328, nisn: '7C-28', nama: 'Adelia Mahmud', jk: 'P', istima: 80, kalam: 85, qiraah: 82, kitabah: 82, uh1: 82, uh2: 82, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 }
+          { id: 7317, nisn: '7C-17', nama: 'Sri Alifah Dawali', jk: 'P', istima: 80, kalam: 88, qiraah: 84, kitabah: 85, uh1: 84, uh2: 84, sts: 82, sas: 84, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7315, nisn: '7C-15', nama: 'St. Khumairah Abas', jk: 'P', istima: 80, kalam: 85, qiraah: 82, kitabah: 90, uh1: 82, uh2: 86, sts: 83, sas: 85, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7305, nisn: '7C-05', nama: 'Syean Abizar Bakri', jk: 'L', istima: 72, kalam: 75, qiraah: 74, kitabah: 75, uh1: 74, uh2: 75, sts: 73, sas: 75, hadir: 21, sakit: 1, izin: 1, alpa: 0 },
+          { id: 7308, nisn: '7C-08', nama: 'Ziar Fikri S. Katili', jk: 'L', istima: 80, kalam: 85, qiraah: 82, kitabah: 80, uh1: 82, uh2: 79, sts: 78, sas: 80, hadir: 22, sakit: 1, izin: 0, alpa: 0 }
         ],
         '7D': [
-          { id: 7401, nisn: '1234501', nama: 'Gafarullah Ente', jk: 'L', istima: 90, kalam: 75, qiraah: 82, kitabah: 75, uh1: 82, uh2: 78, sts: 78, sas: 80, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7402, nisn: '1234502', nama: 'Hairun Mutalib Usman', jk: 'L', istima: 80, kalam: 80, qiraah: 80, kitabah: 75, uh1: 80, uh2: 75, sts: 76, sas: 78, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
           { id: 7403, nisn: '7D-03', nama: 'Abd. Rahman Gani', jk: 'L', istima: 72, kalam: 70, qiraah: 71, kitabah: 72, uh1: 71, uh2: 72, sts: 72, sas: 75, hadir: 21, sakit: 1, izin: 0, alpa: 1 },
           { id: 7404, nisn: '7D-04', nama: 'Abizar Rizki Mohamad', jk: 'L', istima: 75, kalam: 75, qiraah: 75, kitabah: 75, uh1: 75, uh2: 75, sts: 75, sas: 76, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
-          { id: 7405, nisn: '7D-05', nama: 'Rafa Naufal Suleman', jk: 'L', istima: 90, kalam: 72, qiraah: 81, kitabah: 75, uh1: 81, uh2: 78, sts: 78, sas: 80, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7406, nisn: '7D-06', nama: 'Rahmad Ikbal Tuli', jk: 'L', istima: 75, kalam: 75, qiraah: 75, kitabah: 75, uh1: 75, uh2: 75, sts: 75, sas: 76, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
-          { id: 7407, nisn: '7D-07', nama: 'Asyraf Palalu', jk: 'L', istima: 75, kalam: 75, qiraah: 75, kitabah: 75, uh1: 75, uh2: 75, sts: 75, sas: 76, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7408, nisn: '7D-08', nama: 'Aqmal Feb. Naida', jk: 'L', istima: 75, kalam: 75, qiraah: 75, kitabah: 75, uh1: 75, uh2: 75, sts: 75, sas: 76, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7409, nisn: '7D-09', nama: 'Moh. Alfhazril', jk: 'L', istima: 72, kalam: 74, qiraah: 72, kitabah: 74, uh1: 72, uh2: 74, sts: 73, sas: 75, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
-          { id: 7410, nisn: '7D-10', nama: 'Moh. Djamil Asshobari', jk: 'L', istima: 72, kalam: 74, qiraah: 72, kitabah: 74, uh1: 72, uh2: 74, sts: 73, sas: 75, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
-          { id: 7411, nisn: '7D-11', nama: 'Moh. Fadhil Faisal', jk: 'L', istima: 72, kalam: 75, qiraah: 73, kitabah: 74, uh1: 73, uh2: 74, sts: 74, sas: 76, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7412, nisn: '7D-12', nama: 'Latifa Indah Abdullah', jk: 'P', istima: 90, kalam: 85, qiraah: 87, kitabah: 90, uh1: 87, uh2: 87, sts: 86, sas: 88, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7413, nisn: '7D-13', nama: 'Letisa Karlita Aquina', jk: 'P', istima: 85, kalam: 80, qiraah: 82, kitabah: 90, uh1: 82, uh2: 89, sts: 84, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7414, nisn: '7D-14', nama: 'Alika Neva Lahamutu', jk: 'P', istima: 85, kalam: 95, qiraah: 90, kitabah: 95, uh1: 90, uh2: 87, sts: 86, sas: 88, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7415, nisn: '7D-15', nama: 'Alisya Nurmaulida Hunawa', jk: 'P', istima: 85, kalam: 80, qiraah: 82, kitabah: 88, uh1: 82, uh2: 86, sts: 83, sas: 85, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7416, nisn: '7D-16', nama: 'Siti Khumairah Pakaya', jk: 'P', istima: 85, kalam: 90, qiraah: 87, kitabah: 85, uh1: 87, uh2: 85, sts: 84, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7417, nisn: '7D-17', nama: 'Siti Qumaira Sadiki', jk: 'P', istima: 80, kalam: 85, qiraah: 82, kitabah: 85, uh1: 82, uh2: 82, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7418, nisn: '7D-18', nama: 'Siti Regina Abdullah', jk: 'P', istima: 80, kalam: 72, qiraah: 76, kitabah: 80, uh1: 76, uh2: 79, sts: 77, sas: 79, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
+          { id: 7408, nisn: '7D-08', nama: 'Aqmal Feb. Naida', jk: 'L', istima: 75, kalam: 75, qiraah: 75, kitabah: 75, uh1: 75, uh2: 75, sts: 75, sas: 76, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7407, nisn: '7D-07', nama: 'Asyraf Palalu', jk: 'L', istima: 75, kalam: 75, qiraah: 75, kitabah: 75, uh1: 75, uh2: 75, sts: 75, sas: 76, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7419, nisn: '7D-19', nama: 'Balqis Khairunnisa Asi', jk: 'P', istima: 90, kalam: 85, qiraah: 87, kitabah: 90, uh1: 87, uh2: 85, sts: 84, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7420, nisn: '7D-20', nama: 'Cahya Nur Aswad', jk: 'P', istima: 72, kalam: 70, qiraah: 71, kitabah: 72, uh1: 71, uh2: 72, sts: 72, sas: 75, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
           { id: 7421, nisn: '7D-21', nama: 'Chairunnisa Abubakar', jk: 'P', istima: 88, kalam: 75, qiraah: 81, kitabah: 90, uh1: 81, uh2: 87, sts: 83, sas: 85, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7422, nisn: '7D-22', nama: 'Fatmawati Doya', jk: 'P', istima: 85, kalam: 85, qiraah: 85, kitabah: 90, uh1: 85, uh2: 90, sts: 86, sas: 88, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7401, nisn: '1234501', nama: 'Gafarullah Ente', jk: 'L', istima: 90, kalam: 75, qiraah: 82, kitabah: 75, uh1: 82, uh2: 78, sts: 78, sas: 80, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7402, nisn: '1234502', nama: 'Hairun Mutalib Usman', jk: 'L', istima: 80, kalam: 80, qiraah: 80, kitabah: 75, uh1: 80, uh2: 75, sts: 76, sas: 78, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
+          { id: 7426, nisn: '7D-26', nama: 'Inaya Rahmatia Zahra', jk: 'P', istima: 80, kalam: 80, qiraah: 80, kitabah: 90, uh1: 80, uh2: 90, sts: 84, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7427, nisn: '7D-27', nama: 'Isra Bilontalo', jk: 'P', istima: 90, kalam: 80, qiraah: 85, kitabah: 90, uh1: 85, uh2: 87, sts: 85, sas: 87, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7412, nisn: '7D-12', nama: 'Latifa Indah Abdullah', jk: 'P', istima: 90, kalam: 85, qiraah: 87, kitabah: 90, uh1: 87, uh2: 87, sts: 86, sas: 88, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7413, nisn: '7D-13', nama: 'Letisa Karlita Aquina', jk: 'P', istima: 85, kalam: 80, qiraah: 82, kitabah: 90, uh1: 82, uh2: 89, sts: 84, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7409, nisn: '7D-09', nama: 'Moh. Alfhazril', jk: 'L', istima: 72, kalam: 74, qiraah: 72, kitabah: 74, uh1: 72, uh2: 74, sts: 73, sas: 75, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
+          { id: 7410, nisn: '7D-10', nama: 'Moh. Djamil Asshobari', jk: 'L', istima: 72, kalam: 74, qiraah: 72, kitabah: 74, uh1: 72, uh2: 74, sts: 73, sas: 75, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
+          { id: 7411, nisn: '7D-11', nama: 'Moh. Fadhil Faisal', jk: 'L', istima: 72, kalam: 75, qiraah: 73, kitabah: 74, uh1: 73, uh2: 74, sts: 74, sas: 76, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7423, nisn: '7D-23', nama: 'Nagita Domili', jk: 'P', istima: 80, kalam: 80, qiraah: 80, kitabah: 85, uh1: 80, uh2: 81, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7424, nisn: '7D-24', nama: 'Nurhayati Yunus', jk: 'P', istima: 90, kalam: 95, qiraah: 92, kitabah: 90, uh1: 92, uh2: 85, sts: 86, sas: 88, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7425, nisn: '7D-25', nama: 'Nurjahra Dapato', jk: 'P', istima: 75, kalam: 77, qiraah: 76, kitabah: 78, uh1: 76, uh2: 76, sts: 75, sas: 77, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
-          { id: 7426, nisn: '7D-26', nama: 'Inaya Rahmatia Zahra', jk: 'P', istima: 80, kalam: 80, qiraah: 80, kitabah: 90, uh1: 80, uh2: 90, sts: 84, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7427, nisn: '7D-27', nama: 'Isra Bilontalo', jk: 'P', istima: 90, kalam: 80, qiraah: 85, kitabah: 90, uh1: 85, uh2: 87, sts: 85, sas: 87, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7428, nisn: '7D-28', nama: 'Sartin Latif', jk: 'P', istima: 90, kalam: 95, qiraah: 92, kitabah: 92, uh1: 92, uh2: 88, sts: 88, sas: 90, hadir: 23, sakit: 0, izin: 0, alpa: 0 }
+          { id: 7405, nisn: '7D-05', nama: 'Rafa Naufal Suleman', jk: 'L', istima: 90, kalam: 72, qiraah: 81, kitabah: 75, uh1: 81, uh2: 78, sts: 78, sas: 80, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7406, nisn: '7D-06', nama: 'Rahmad Ikbal Tuli', jk: 'L', istima: 75, kalam: 75, qiraah: 75, kitabah: 75, uh1: 75, uh2: 75, sts: 75, sas: 76, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
+          { id: 7428, nisn: '7D-28', nama: 'Sartin Latif', jk: 'P', istima: 90, kalam: 95, qiraah: 92, kitabah: 92, uh1: 92, uh2: 88, sts: 88, sas: 90, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7416, nisn: '7D-16', nama: 'Siti Khumairah Pakaya', jk: 'P', istima: 85, kalam: 90, qiraah: 87, kitabah: 85, uh1: 87, uh2: 85, sts: 84, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7417, nisn: '7D-17', nama: 'Siti Qumaira Sadiki', jk: 'P', istima: 80, kalam: 85, qiraah: 82, kitabah: 85, uh1: 82, uh2: 82, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7418, nisn: '7D-18', nama: 'Siti Regina Abdullah', jk: 'P', istima: 80, kalam: 72, qiraah: 76, kitabah: 80, uh1: 76, uh2: 79, sts: 77, sas: 79, hadir: 22, sakit: 1, izin: 0, alpa: 0 }
         ],
         '7E': [
-          { id: 7501, nisn: '1234501', nama: 'Hanif Abad Lamondji', jk: 'L', istima: 80, kalam: 75, qiraah: 77, kitabah: 75, uh1: 77, uh2: 74, sts: 75, sas: 77, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
-          { id: 7502, nisn: '1234502', nama: 'Faturrahman K UI', jk: 'L', istima: 80, kalam: 78, qiraah: 79, kitabah: 75, uh1: 79, uh2: 74, sts: 75, sas: 77, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7503, nisn: '7E-03', nama: 'Moh. Allfahri Akase', jk: 'L', istima: 80, kalam: 75, qiraah: 77, kitabah: 75, uh1: 77, uh2: 74, sts: 75, sas: 77, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
-          { id: 7504, nisn: '7E-04', nama: 'Moh. Irsan Dama', jk: 'L', istima: 85, kalam: 90, qiraah: 87, kitabah: 75, uh1: 87, uh2: 74, sts: 78, sas: 80, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7505, nisn: '7E-05', nama: 'Moh. Khairul Bandangan', jk: 'L', istima: 80, kalam: 76, qiraah: 78, kitabah: 75, uh1: 78, uh2: 74, sts: 75, sas: 77, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
-          { id: 7506, nisn: '7E-06', nama: 'Varelsky Whilian Basri', jk: 'L', istima: 80, kalam: 75, qiraah: 77, kitabah: 75, uh1: 77, uh2: 74, sts: 75, sas: 77, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7507, nisn: '7E-07', nama: 'Zaidan Safaraz Talha', jk: 'L', istima: 73, kalam: 74, qiraah: 74, kitabah: 75, uh1: 74, uh2: 74, sts: 73, sas: 75, hadir: 21, sakit: 1, izin: 1, alpa: 0 },
-          { id: 7508, nisn: '7E-08', nama: 'Reza Farhan Ibrahim', jk: 'L', istima: 80, kalam: 75, qiraah: 77, kitabah: 75, uh1: 77, uh2: 74, sts: 75, sas: 77, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7509, nisn: '7E-09', nama: 'Moh. Rehan Y', jk: 'L', istima: 75, kalam: 75, qiraah: 75, kitabah: 75, uh1: 75, uh2: 74, sts: 74, sas: 76, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
-          { id: 7510, nisn: '7E-10', nama: 'Al Basyir Mantali', jk: 'L', istima: 80, kalam: 75, qiraah: 77, kitabah: 75, uh1: 77, uh2: 74, sts: 75, sas: 77, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7511, nisn: '7E-11', nama: 'Alif Ziyad Halunteki', jk: 'L', istima: 80, kalam: 75, qiraah: 77, kitabah: 75, uh1: 77, uh2: 74, sts: 75, sas: 77, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7512, nisn: '7E-12', nama: 'Adiba Azzahra Kamumu', jk: 'P', istima: 85, kalam: 80, qiraah: 82, kitabah: 85, uh1: 82, uh2: 82, sts: 81, sas: 83, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7513, nisn: '7E-13', nama: 'Adinda Fransiska Yusuf', jk: 'P', istima: 85, kalam: 85, qiraah: 85, kitabah: 80, uh1: 85, uh2: 79, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7514, nisn: '7E-14', nama: 'Hanifa Humaira Husa', jk: 'P', istima: 85, kalam: 88, qiraah: 86, kitabah: 80, uh1: 86, uh2: 78, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7515, nisn: '7E-15', nama: 'Hanna Inayah Rizal Djafar', jk: 'P', istima: 80, kalam: 90, qiraah: 85, kitabah: 85, uh1: 85, uh2: 85, sts: 83, sas: 85, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7516, nisn: '7E-16', nama: 'Hawaria Billa Yunus', jk: 'P', istima: 90, kalam: 85, qiraah: 87, kitabah: 85, uh1: 87, uh2: 80, sts: 82, sas: 84, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7517, nisn: '7E-17', nama: 'Maryam Sia', jk: 'P', istima: 85, kalam: 90, qiraah: 87, kitabah: 80, uh1: 87, uh2: 80, sts: 81, sas: 83, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7518, nisn: '7E-18', nama: 'Kayla Mikaila Mahari Moh.', jk: 'P', istima: 80, kalam: 80, qiraah: 80, kitabah: 85, uh1: 80, uh2: 80, sts: 79, sas: 81, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
-          { id: 7519, nisn: '7E-19', nama: 'Sri Fahira Tomayahu', jk: 'P', istima: 88, kalam: 90, qiraah: 89, kitabah: 85, uh1: 89, uh2: 87, sts: 86, sas: 88, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7520, nisn: '7E-20', nama: 'Sri Safiani Abdullah', jk: 'P', istima: 80, kalam: 95, qiraah: 87, kitabah: 80, uh1: 87, uh2: 85, sts: 84, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7521, nisn: '7E-21', nama: 'Nafi Slakina Hakude', jk: 'P', istima: 85, kalam: 95, qiraah: 90, kitabah: 85, uh1: 90, uh2: 87, sts: 86, sas: 88, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7522, nisn: '7E-22', nama: 'Putri Sepmawati Abduraham', jk: 'P', istima: 85, kalam: 89, qiraah: 87, kitabah: 75, uh1: 87, uh2: 72, sts: 77, sas: 79, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
+          { id: 7510, nisn: '7E-10', nama: 'Al Basyir Mantali', jk: 'L', istima: 80, kalam: 75, qiraah: 77, kitabah: 75, uh1: 77, uh2: 74, sts: 75, sas: 77, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7511, nisn: '7E-11', nama: 'Alif Ziyad Halunteki', jk: 'L', istima: 80, kalam: 75, qiraah: 77, kitabah: 75, uh1: 77, uh2: 74, sts: 75, sas: 77, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7523, nisn: '7E-23', nama: 'Deswita Khumaira Usman', jk: 'P', istima: 90, kalam: 80, qiraah: 85, kitabah: 90, uh1: 85, uh2: 84, sts: 83, sas: 85, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7524, nisn: '7E-24', nama: 'Diva Naura Kai', jk: 'P', istima: 85, kalam: 90, qiraah: 87, kitabah: 95, uh1: 87, uh2: 90, sts: 87, sas: 89, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7525, nisn: '7E-25', nama: 'Dzakira Talita Z.A', jk: 'P', istima: 85, kalam: 88, qiraah: 86, kitabah: 90, uh1: 86, uh2: 85, sts: 84, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7502, nisn: '1234502', nama: 'Faturrahman K UI', jk: 'L', istima: 80, kalam: 78, qiraah: 79, kitabah: 75, uh1: 79, uh2: 74, sts: 75, sas: 77, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7501, nisn: '1234501', nama: 'Hanif Abad Lamondji', jk: 'L', istima: 80, kalam: 75, qiraah: 77, kitabah: 75, uh1: 77, uh2: 74, sts: 75, sas: 77, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
+          { id: 7514, nisn: '7E-14', nama: 'Hanifa Humaira Husa', jk: 'P', istima: 85, kalam: 88, qiraah: 86, kitabah: 80, uh1: 86, uh2: 78, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7515, nisn: '7E-15', nama: 'Hanna Inayah Rizal Djafar', jk: 'P', istima: 80, kalam: 90, qiraah: 85, kitabah: 85, uh1: 85, uh2: 85, sts: 83, sas: 85, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7516, nisn: '7E-16', nama: 'Hawaria Billa Yunus', jk: 'P', istima: 90, kalam: 85, qiraah: 87, kitabah: 85, uh1: 87, uh2: 80, sts: 82, sas: 84, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7518, nisn: '7E-18', nama: 'Kayla Mikaila Mahari Moh.', jk: 'P', istima: 80, kalam: 80, qiraah: 80, kitabah: 85, uh1: 80, uh2: 80, sts: 79, sas: 81, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
+          { id: 7517, nisn: '7E-17', nama: 'Maryam Sia', jk: 'P', istima: 85, kalam: 90, qiraah: 87, kitabah: 80, uh1: 87, uh2: 80, sts: 81, sas: 83, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7503, nisn: '7E-03', nama: 'Moh. Allfahri Akase', jk: 'L', istima: 80, kalam: 75, qiraah: 77, kitabah: 75, uh1: 77, uh2: 74, sts: 75, sas: 77, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
+          { id: 7504, nisn: '7E-04', nama: 'Moh. Irsan Dama', jk: 'L', istima: 85, kalam: 90, qiraah: 87, kitabah: 75, uh1: 87, uh2: 74, sts: 78, sas: 80, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7505, nisn: '7E-05', nama: 'Moh. Khairul Bandangan', jk: 'L', istima: 80, kalam: 76, qiraah: 78, kitabah: 75, uh1: 78, uh2: 74, sts: 75, sas: 77, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
+          { id: 7509, nisn: '7E-09', nama: 'Moh. Rehan Y', jk: 'L', istima: 75, kalam: 75, qiraah: 75, kitabah: 75, uh1: 75, uh2: 74, sts: 74, sas: 76, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
+          { id: 7521, nisn: '7E-21', nama: 'Nafi Slakina Hakude', jk: 'P', istima: 85, kalam: 95, qiraah: 90, kitabah: 85, uh1: 90, uh2: 87, sts: 86, sas: 88, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7526, nisn: '7E-26', nama: 'Naura Nazhifa Zakaria', jk: 'P', istima: 80, kalam: 85, qiraah: 82, kitabah: 85, uh1: 82, uh2: 81, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7527, nisn: '7E-27', nama: 'Naura Syakila Mamonto', jk: 'P', istima: 90, kalam: 85, qiraah: 87, kitabah: 80, uh1: 87, uh2: 79, sts: 81, sas: 83, hadir: 23, sakit: 0, izin: 0, alpa: 0 }
+          { id: 7527, nisn: '7E-27', nama: 'Naura Syakila Mamonto', jk: 'P', istima: 90, kalam: 85, qiraah: 87, kitabah: 80, uh1: 87, uh2: 79, sts: 81, sas: 83, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7522, nisn: '7E-22', nama: 'Putri Sepmawati Abduraham', jk: 'P', istima: 85, kalam: 89, qiraah: 87, kitabah: 75, uh1: 87, uh2: 72, sts: 77, sas: 79, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
+          { id: 7508, nisn: '7E-08', nama: 'Reza Farhan Ibrahim', jk: 'L', istima: 80, kalam: 75, qiraah: 77, kitabah: 75, uh1: 77, uh2: 74, sts: 75, sas: 77, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7519, nisn: '7E-19', nama: 'Sri Fahira Tomayahu', jk: 'P', istima: 88, kalam: 90, qiraah: 89, kitabah: 85, uh1: 89, uh2: 87, sts: 86, sas: 88, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7520, nisn: '7E-20', nama: 'Sri Safiani Abdullah', jk: 'P', istima: 80, kalam: 95, qiraah: 87, kitabah: 80, uh1: 87, uh2: 85, sts: 84, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7506, nisn: '7E-06', nama: 'Varelsky Whilian Basri', jk: 'L', istima: 80, kalam: 75, qiraah: 77, kitabah: 75, uh1: 77, uh2: 74, sts: 75, sas: 77, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7507, nisn: '7E-07', nama: 'Zaidan Safaraz Talha', jk: 'L', istima: 73, kalam: 74, qiraah: 74, kitabah: 75, uh1: 74, uh2: 74, sts: 73, sas: 75, hadir: 21, sakit: 1, izin: 1, alpa: 0 }
         ],
         '7F': [
-          { id: 7601, nisn: '1234501', nama: 'Muhaimin Al Asqotullah', jk: 'L', istima: 75, kalam: 80, qiraah: 77, kitabah: 75, uh1: 77, uh2: 72, sts: 74, sas: 76, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
-          { id: 7602, nisn: '1234502', nama: 'Ahmad Nur Hidayat Koem', jk: 'L', istima: 75, kalam: 75, qiraah: 75, kitabah: 75, uh1: 75, uh2: 72, sts: 74, sas: 76, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7603, nisn: '7F-03', nama: 'Adnan Janujaz Laiya', jk: 'L', istima: 75, kalam: 90, qiraah: 82, kitabah: 75, uh1: 82, uh2: 72, sts: 75, sas: 77, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
+          { id: 7615, nisn: '7F-15', nama: 'Adresia Syaqyila Madu', jk: 'P', istima: 80, kalam: 85, qiraah: 82, kitabah: 80, uh1: 82, uh2: 79, sts: 79, sas: 81, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
           { id: 7604, nisn: '7F-04', nama: 'Ahmad Fauzan Gani', jk: 'L', istima: 75, kalam: 75, qiraah: 75, kitabah: 75, uh1: 75, uh2: 72, sts: 74, sas: 76, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7605, nisn: '7F-05', nama: 'Ihsan Fadil Bau', jk: 'L', istima: 75, kalam: 75, qiraah: 75, kitabah: 75, uh1: 75, uh2: 72, sts: 74, sas: 76, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7606, nisn: '7F-06', nama: 'Khairul Syabriady Matuwala', jk: 'L', istima: 75, kalam: 73, qiraah: 74, kitabah: 80, uh1: 74, uh2: 78, sts: 76, sas: 78, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
-          { id: 7607, nisn: '7F-07', nama: 'M. Farlan Bakari', jk: 'L', istima: 78, kalam: 75, qiraah: 76, kitabah: 75, uh1: 76, uh2: 75, sts: 75, sas: 77, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7608, nisn: '7F-08', nama: 'Moh. Israjudin Djibran', jk: 'L', istima: 78, kalam: 75, qiraah: 76, kitabah: 75, uh1: 76, uh2: 72, sts: 74, sas: 76, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
-          { id: 7609, nisn: '7F-09', nama: 'Muh. Nazrullah Djafar', jk: 'L', istima: 72, kalam: 85, qiraah: 78, kitabah: 80, uh1: 78, uh2: 82, sts: 79, sas: 81, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7602, nisn: '1234502', nama: 'Ahmad Nur Hidayat Koem', jk: 'L', istima: 75, kalam: 75, qiraah: 75, kitabah: 75, uh1: 75, uh2: 72, sts: 74, sas: 76, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7617, nisn: '7F-17', nama: 'Aldira Mutmainnah Kabula', jk: 'P', istima: 80, kalam: 75, qiraah: 77, kitabah: 75, uh1: 77, uh2: 72, sts: 74, sas: 76, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
           { id: 7610, nisn: '7F-10', nama: 'Alpais Abdullah', jk: 'L', istima: 72, kalam: 80, qiraah: 76, kitabah: 75, uh1: 76, uh2: 72, sts: 74, sas: 76, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
           { id: 7611, nisn: '7F-11', nama: 'Almira Lasoma', jk: 'P', istima: 85, kalam: 80, qiraah: 82, kitabah: 90, uh1: 82, uh2: 89, sts: 84, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7612, nisn: '7F-12', nama: 'Andi Tabila Aburera', jk: 'P', istima: 78, kalam: 80, qiraah: 79, kitabah: 85, uh1: 79, uh2: 82, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7613, nisn: '7F-13', nama: 'Atika Zahra Harun', jk: 'P', istima: 90, kalam: 85, qiraah: 87, kitabah: 90, uh1: 87, uh2: 87, sts: 86, sas: 88, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7614, nisn: '7F-14', nama: 'Nadin Bakhtiar', jk: 'P', istima: 85, kalam: 80, qiraah: 82, kitabah: 85, uh1: 82, uh2: 85, sts: 83, sas: 85, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7615, nisn: '7F-15', nama: 'Adresia Syaqyila Madu', jk: 'P', istima: 80, kalam: 85, qiraah: 82, kitabah: 80, uh1: 82, uh2: 79, sts: 79, sas: 81, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
-          { id: 7616, nisn: '7F-16', nama: 'St. Khumairah Talalu', jk: 'P', istima: 80, kalam: 85, qiraah: 82, kitabah: 85, uh1: 82, uh2: 81, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7617, nisn: '7F-17', nama: 'Aldira Mutmainnah Kabula', jk: 'P', istima: 80, kalam: 75, qiraah: 77, kitabah: 75, uh1: 77, uh2: 72, sts: 74, sas: 76, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
+          { id: 7605, nisn: '7F-05', nama: 'Ihsan Fadil Bau', jk: 'L', istima: 75, kalam: 75, qiraah: 75, kitabah: 75, uh1: 75, uh2: 72, sts: 74, sas: 76, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7618, nisn: '7F-18', nama: 'Jazira Fathiah Sadi', jk: 'P', istima: 80, kalam: 80, qiraah: 80, kitabah: 80, uh1: 80, uh2: 80, sts: 79, sas: 81, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7619, nisn: '7F-19', nama: 'Kesya Purnama Bilondatu', jk: 'P', istima: 85, kalam: 90, qiraah: 87, kitabah: 80, uh1: 87, uh2: 77, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7606, nisn: '7F-06', nama: 'Khairul Syabriady Matuwala', jk: 'L', istima: 75, kalam: 73, qiraah: 74, kitabah: 80, uh1: 74, uh2: 78, sts: 76, sas: 78, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
           { id: 7620, nisn: '7F-20', nama: 'Latifa Ainun Bora', jk: 'P', istima: 85, kalam: 75, qiraah: 80, kitabah: 75, uh1: 80, uh2: 72, sts: 75, sas: 77, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7621, nisn: '7F-21', nama: 'St Ayisah Tantu', jk: 'P', istima: 85, kalam: 86, qiraah: 85, kitabah: 78, uh1: 85, uh2: 74, sts: 78, sas: 80, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7622, nisn: '7F-22', nama: 'Syahqyila Maulidia Rahman', jk: 'P', istima: 72, kalam: 75, qiraah: 74, kitabah: 75, uh1: 74, uh2: 75, sts: 74, sas: 76, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
+          { id: 7607, nisn: '7F-07', nama: 'M. Farlan Bakari', jk: 'L', istima: 78, kalam: 75, qiraah: 76, kitabah: 75, uh1: 76, uh2: 75, sts: 75, sas: 77, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7608, nisn: '7F-08', nama: 'Moh. Israjudin Djibran', jk: 'L', istima: 78, kalam: 75, qiraah: 76, kitabah: 75, uh1: 76, uh2: 72, sts: 74, sas: 76, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
+          { id: 7626, nisn: '7F-26', nama: 'Muh. Alfatan Kadir', jk: 'L', istima: 75, kalam: 75, qiraah: 75, kitabah: 75, uh1: 75, uh2: 75, sts: 75, sas: 76, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
+          { id: 7609, nisn: '7F-09', nama: 'Muh. Nazrullah Djafar', jk: 'L', istima: 72, kalam: 85, qiraah: 78, kitabah: 80, uh1: 78, uh2: 82, sts: 79, sas: 81, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7601, nisn: '1234501', nama: 'Muhaimin Al Asqotullah', jk: 'L', istima: 75, kalam: 80, qiraah: 77, kitabah: 75, uh1: 77, uh2: 72, sts: 74, sas: 76, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
+          { id: 7614, nisn: '7F-14', nama: 'Nadin Bakhtiar', jk: 'P', istima: 85, kalam: 80, qiraah: 82, kitabah: 85, uh1: 82, uh2: 85, sts: 83, sas: 85, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7623, nisn: '7F-23', nama: 'Nur Ain Saefullah', jk: 'P', istima: 80, kalam: 80, qiraah: 80, kitabah: 85, uh1: 80, uh2: 85, sts: 81, sas: 83, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7624, nisn: '7F-24', nama: 'Nur Amiandra Husain', jk: 'P', istima: 80, kalam: 78, qiraah: 79, kitabah: 75, uh1: 79, uh2: 72, sts: 75, sas: 77, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7625, nisn: '7F-25', nama: 'Nur Syifa Hanapi', jk: 'P', istima: 80, kalam: 82, qiraah: 81, kitabah: 80, uh1: 81, uh2: 79, sts: 79, sas: 81, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7626, nisn: '7F-26', nama: 'Muh. Alfatan Kadir', jk: 'L', istima: 75, kalam: 75, qiraah: 75, kitabah: 75, uh1: 75, uh2: 75, sts: 75, sas: 76, hadir: 22, sakit: 0, izin: 1, alpa: 0 }
+          { id: 7621, nisn: '7F-21', nama: 'St Ayisah Tantu', jk: 'P', istima: 85, kalam: 86, qiraah: 85, kitabah: 78, uh1: 85, uh2: 74, sts: 78, sas: 80, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7616, nisn: '7F-16', nama: 'St. Khumairah Talalu', jk: 'P', istima: 80, kalam: 85, qiraah: 82, kitabah: 85, uh1: 82, uh2: 81, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7622, nisn: '7F-22', nama: 'Syahqyila Maulidia Rahman', jk: 'P', istima: 72, kalam: 75, qiraah: 74, kitabah: 75, uh1: 74, uh2: 75, sts: 74, sas: 76, hadir: 22, sakit: 1, izin: 0, alpa: 0 }
         ],
         '7G': [
-          { id: 7701, nisn: '1234501', nama: 'Daffa Ibnu Hafizh Djabli', jk: 'L', istima: 70, kalam: 76, qiraah: 73, kitabah: 90, uh1: 73, uh2: 81, sts: 76, sas: 78, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
-          { id: 7702, nisn: '1234502', nama: 'Dzul Gian Ardhani Panto', jk: 'L', istima: 90, kalam: 85, qiraah: 87, kitabah: 85, uh1: 87, uh2: 79, sts: 76, sas: 78, hadir: 21, sakit: 1, izin: 0, alpa: 1 },
-          { id: 7703, nisn: '7G-03', nama: 'Muhammad Ihsan Al Fatih', jk: 'L', istima: 80, kalam: 80, qiraah: 80, kitabah: 80, uh1: 80, uh2: 80, sts: 78, sas: 80, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7704, nisn: '7G-04', nama: 'Muh. Ravista Gumohung', jk: 'L', istima: 73, kalam: 75, qiraah: 74, kitabah: 80, uh1: 74, uh2: 76, sts: 75, sas: 77, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
-          { id: 7705, nisn: '7G-05', nama: 'Moh. Ali Ashari Karim', jk: 'L', istima: 78, kalam: 80, qiraah: 79, kitabah: 80, uh1: 79, uh2: 79, sts: 78, sas: 80, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7706, nisn: '7G-06', nama: 'Moh. Alim Abas', jk: 'L', istima: 75, kalam: 80, qiraah: 77, kitabah: 80, uh1: 77, uh2: 79, sts: 77, sas: 79, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7707, nisn: '7G-07', nama: 'Moh. Danial Akutu', jk: 'L', istima: 78, kalam: 78, qiraah: 78, kitabah: 78, uh1: 78, uh2: 78, sts: 76, sas: 78, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
-          { id: 7708, nisn: '7G-08', nama: 'Moh. Fahril Tuli', jk: 'L', istima: 75, kalam: 75, qiraah: 75, kitabah: 75, uh1: 75, uh2: 76, sts: 75, sas: 77, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7709, nisn: '7G-09', nama: 'Moh. Rivai Dunggio', jk: 'L', istima: 78, kalam: 78, qiraah: 78, kitabah: 78, uh1: 78, uh2: 78, sts: 76, sas: 78, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
-          { id: 7710, nisn: '7G-10', nama: 'Rizki Harunsnya Genti', jk: 'L', istima: 78, kalam: 80, qiraah: 79, kitabah: 80, uh1: 79, uh2: 79, sts: 77, sas: 79, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7711, nisn: '7G-11', nama: 'Mahardika Pratama Pomalingo', jk: 'L', istima: 72, kalam: 85, qiraah: 78, kitabah: 80, uh1: 78, uh2: 79, sts: 78, sas: 80, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7712, nisn: '7G-12', nama: 'Tria Ayla Kintanti Giola', jk: 'P', istima: 90, kalam: 95, qiraah: 92, kitabah: 80, uh1: 92, uh2: 82, sts: 84, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7713, nisn: '7G-13', nama: 'Zara Nadia Akhyar Habibie', jk: 'P', istima: 100, kalam: 90, qiraah: 95, kitabah: 90, uh1: 95, uh2: 87, sts: 88, sas: 90, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7714, nisn: '7G-14', nama: 'Zenab Pobi', jk: 'P', istima: 100, kalam: 90, qiraah: 95, kitabah: 90, uh1: 95, uh2: 87, sts: 88, sas: 90, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7715, nisn: '7G-15', nama: 'Zurayfa Aulia Putri Yusuf', jk: 'P', istima: 80, kalam: 80, qiraah: 80, kitabah: 85, uh1: 80, uh2: 82, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7716, nisn: '7G-16', nama: 'Rahmatia Ramadhani Usman', jk: 'P', istima: 85, kalam: 90, qiraah: 87, kitabah: 85, uh1: 87, uh2: 80, sts: 82, sas: 84, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7717, nisn: '7G-17', nama: 'Rapia Rendi Isa', jk: 'P', istima: 90, kalam: 95, qiraah: 92, kitabah: 88, uh1: 92, uh2: 85, sts: 86, sas: 88, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7718, nisn: '7G-18', nama: 'Rifka Ramadhani Bakari', jk: 'P', istima: 90, kalam: 90, qiraah: 90, kitabah: 85, uh1: 90, uh2: 81, sts: 84, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7727, nisn: '7G-27', nama: 'Aqifah Naila Antu', jk: 'P', istima: 100, kalam: 90, qiraah: 95, kitabah: 80, uh1: 95, uh2: 82, sts: 85, sas: 87, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7719, nisn: '7G-19', nama: 'Aqilah Filzah Andri Kilo', jk: 'P', istima: 90, kalam: 90, qiraah: 90, kitabah: 90, uh1: 90, uh2: 89, sts: 88, sas: 90, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7720, nisn: '7G-20', nama: 'Aqillah Khairin Putri Luntaya', jk: 'P', istima: 90, kalam: 90, qiraah: 90, kitabah: 88, uh1: 90, uh2: 85, sts: 86, sas: 88, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7721, nisn: '7G-21', nama: 'Ashillah Namora Husain', jk: 'P', istima: 100, kalam: 90, qiraah: 95, kitabah: 88, uh1: 95, uh2: 85, sts: 86, sas: 88, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7722, nisn: '7G-22', nama: 'Aulia Kalapati', jk: 'P', istima: 80, kalam: 80, qiraah: 80, kitabah: 85, uh1: 80, uh2: 82, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7723, nisn: '7G-23', nama: 'Ayira Mustafa', jk: 'P', istima: 90, kalam: 85, qiraah: 87, kitabah: 85, uh1: 87, uh2: 81, sts: 83, sas: 85, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7701, nisn: '1234501', nama: 'Daffa Ibnu Hafizh Djabli', jk: 'L', istima: 70, kalam: 76, qiraah: 73, kitabah: 90, uh1: 73, uh2: 81, sts: 76, sas: 78, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
+          { id: 7702, nisn: '1234502', nama: 'Dzul Gian Ardhani Panto', jk: 'L', istima: 90, kalam: 85, qiraah: 87, kitabah: 85, uh1: 87, uh2: 79, sts: 76, sas: 78, hadir: 21, sakit: 1, izin: 0, alpa: 1 },
           { id: 7724, nisn: '7G-24', nama: 'Farah Alya Abdul gani', jk: 'P', istima: 85, kalam: 80, qiraah: 82, kitabah: 85, uh1: 82, uh2: 85, sts: 83, sas: 85, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7725, nisn: '7G-25', nama: 'Fatimah Hasan', jk: 'P', istima: 95, kalam: 90, qiraah: 92, kitabah: 88, uh1: 92, uh2: 88, sts: 88, sas: 90, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
           { id: 7726, nisn: '7G-26', nama: 'Humaira Dali', jk: 'P', istima: 85, kalam: 90, qiraah: 87, kitabah: 90, uh1: 87, uh2: 85, sts: 85, sas: 87, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
-          { id: 7727, nisn: '7G-27', nama: 'Aqifah Naila Antu', jk: 'P', istima: 100, kalam: 90, qiraah: 95, kitabah: 80, uh1: 95, uh2: 82, sts: 85, sas: 87, hadir: 23, sakit: 0, izin: 0, alpa: 0 }
+          { id: 7711, nisn: '7G-11', nama: 'Mahardika Pratama Pomalingo', jk: 'L', istima: 72, kalam: 85, qiraah: 78, kitabah: 80, uh1: 78, uh2: 79, sts: 78, sas: 80, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7705, nisn: '7G-05', nama: 'Moh. Ali Ashari Karim', jk: 'L', istima: 78, kalam: 80, qiraah: 79, kitabah: 80, uh1: 79, uh2: 79, sts: 78, sas: 80, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7706, nisn: '7G-06', nama: 'Moh. Alim Abas', jk: 'L', istima: 75, kalam: 80, qiraah: 77, kitabah: 80, uh1: 77, uh2: 79, sts: 77, sas: 79, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7707, nisn: '7G-07', nama: 'Moh. Danial Akutu', jk: 'L', istima: 78, kalam: 78, qiraah: 78, kitabah: 78, uh1: 78, uh2: 78, sts: 76, sas: 78, hadir: 22, sakit: 1, izin: 0, alpa: 0 },
+          { id: 7708, nisn: '7G-08', nama: 'Moh. Fahril Tuli', jk: 'L', istima: 75, kalam: 75, qiraah: 75, kitabah: 75, uh1: 75, uh2: 76, sts: 75, sas: 77, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7709, nisn: '7G-09', nama: 'Moh. Rivai Dunggio', jk: 'L', istima: 78, kalam: 78, qiraah: 78, kitabah: 78, uh1: 78, uh2: 78, sts: 76, sas: 78, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
+          { id: 7704, nisn: '7G-04', nama: 'Muh. Ravista Gumohung', jk: 'L', istima: 73, kalam: 75, qiraah: 74, kitabah: 80, uh1: 74, uh2: 76, sts: 75, sas: 77, hadir: 22, sakit: 0, izin: 1, alpa: 0 },
+          { id: 7703, nisn: '7G-03', nama: 'Muhammad Ihsan Al Fatih', jk: 'L', istima: 80, kalam: 80, qiraah: 80, kitabah: 80, uh1: 80, uh2: 80, sts: 78, sas: 80, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7716, nisn: '7G-16', nama: 'Rahmatia Ramadhani Usman', jk: 'P', istima: 85, kalam: 90, qiraah: 87, kitabah: 85, uh1: 87, uh2: 80, sts: 82, sas: 84, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7717, nisn: '7G-17', nama: 'Rapia Rendi Isa', jk: 'P', istima: 90, kalam: 95, qiraah: 92, kitabah: 88, uh1: 92, uh2: 85, sts: 86, sas: 88, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7718, nisn: '7G-18', nama: 'Rifka Ramadhani Bakari', jk: 'P', istima: 90, kalam: 90, qiraah: 90, kitabah: 85, uh1: 90, uh2: 81, sts: 84, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7710, nisn: '7G-10', nama: 'Rizki Harunsnya Genti', jk: 'L', istima: 78, kalam: 80, qiraah: 79, kitabah: 80, uh1: 79, uh2: 79, sts: 77, sas: 79, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7712, nisn: '7G-12', nama: 'Tria Ayla Kintanti Giola', jk: 'P', istima: 90, kalam: 95, qiraah: 92, kitabah: 80, uh1: 92, uh2: 82, sts: 84, sas: 86, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7713, nisn: '7G-13', nama: 'Zara Nadia Akhyar Habibie', jk: 'P', istima: 100, kalam: 90, qiraah: 95, kitabah: 90, uh1: 95, uh2: 87, sts: 88, sas: 90, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7714, nisn: '7G-14', nama: 'Zenab Pobi', jk: 'P', istima: 100, kalam: 90, qiraah: 95, kitabah: 90, uh1: 95, uh2: 87, sts: 88, sas: 90, hadir: 23, sakit: 0, izin: 0, alpa: 0 },
+          { id: 7715, nisn: '7G-15', nama: 'Zurayfa Aulia Putri Yusuf', jk: 'P', istima: 80, kalam: 80, qiraah: 80, kitabah: 85, uh1: 80, uh2: 82, sts: 80, sas: 82, hadir: 23, sakit: 0, izin: 0, alpa: 0 }
         ]
       },
       journals: [
@@ -548,12 +548,21 @@
 
     let state = loadState();
 
+    function sortAllStudentsAlphabetically(studentsObj) {
+      if (!studentsObj) return;
+      Object.keys(studentsObj).forEach(cls => {
+        if (Array.isArray(studentsObj[cls])) {
+          studentsObj[cls].sort((a, b) => a.nama.localeCompare(b.nama, 'id', { sensitivity: 'base' }));
+        }
+      });
+    }
+
     function loadState() {
       try {
         const saved = localStorage.getItem(STORAGE_KEY);
         if (saved) {
           const parsed = JSON.parse(saved);
-          return {
+          const merged = {
             ...DEFAULT_STATE,
             ...parsed,
             settings: { ...DEFAULT_STATE.settings, ...(parsed.settings || {}) },
@@ -561,15 +570,20 @@
             students: { ...DEFAULT_STATE.students, ...(parsed.students || {}) },
             waliKelas7A: { ...DEFAULT_STATE.waliKelas7A, ...(parsed.waliKelas7A || {}) }
           };
+          sortAllStudentsAlphabetically(merged.students);
+          return merged;
         }
       } catch (e) {
         console.error('Gagal memuat data:', e);
       }
-      return JSON.parse(JSON.stringify(DEFAULT_STATE));
+      const fresh = JSON.parse(JSON.stringify(DEFAULT_STATE));
+      sortAllStudentsAlphabetically(fresh.students);
+      return fresh;
     }
 
     function saveState(showNotify = false) {
       try {
+        sortAllStudentsAlphabetically(state.students);
         localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
         updateSidebarIdentity();
         if (showNotify) {
@@ -581,7 +595,7 @@
     }
 
     // =========================================================================
-    // 2. DATA 19 MODUL (18 MODUL ASLI + ANALISIS PEKAN EFEKTIF TERKONEKSI)
+    // 2. DATA 19 MODUL (TERMASUK ANALISIS PEKAN EFEKTIF TERKONEKSI)
     // =========================================================================
     const MODULES = [
       { id: 'data-kelas', num: 1, title: 'Data Kelas Saya', subtitle: 'Identitas, Kepala Madrasah & Siswa 7A-7G', icon: 'file-user', color: 'emerald' },
@@ -616,7 +630,7 @@
       const pekanEfektif = Math.max(0, totalPekan - totalTidakEfektif);
       const jpPerPertemuan = Number(state.settings.jpPerPertemuan) || 3;
       const totalJpEfektif = pekanEfektif * jpPerPertemuan;
-      const pertemuanEfektif = Math.max(12, pekanEfektif); // 6 pertemuan Bab 4 + 6 pertemuan Bab 5 = 12 pertemuan efektif
+      const pertemuanEfektif = Math.max(12, pekanEfektif);
       return {
         totalPekan,
         totalTidakEfektif,
@@ -871,7 +885,6 @@
       renderSidebar();
       renderCurrentModule();
       
-      // Close sidebar on mobile
       const sidebar = document.getElementById('sidebar');
       const backdrop = document.getElementById('sidebar-backdrop');
       if (!sidebar.classList.contains('-translate-x-full') && window.innerWidth < 1024) {
@@ -890,7 +903,7 @@
 
     function printDocument() {
       if (state.activeModule === 'dashboard') {
-        showToast('Silakan pilih salah satu dari 18 dokumen perangkat terlebih dahulu untuk dicetak.', 'warning');
+        showToast('Silakan pilih salah satu dari 19 dokumen perangkat terlebih dahulu untuk dicetak.', 'warning');
         return;
       }
       window.print();
@@ -929,14 +942,14 @@
     }
 
     // =========================================================================
-    // 6. MODULE VIEWS RENDERER (SEMUA 18 MODUL + DASHBOARD)
+    // 6. MODULE VIEWS RENDERER (SEMUA 19 MODUL + DASHBOARD)
     // =========================================================================
     function renderCurrentModule() {
       const container = document.getElementById('app-container');
       const mod = MODULES.find(m => m.id === state.activeModule);
 
       if (state.activeModule === 'dashboard') {
-        document.getElementById('breadcrumb-current').textContent = 'Beranda (18 Menu Utama)';
+        document.getElementById('breadcrumb-current').textContent = 'Beranda (19 Menu Utama)';
         document.getElementById('page-title').textContent = 'Satu Aplikasi, Dari ATP Sampai Rapor';
         container.innerHTML = renderDashboardView();
       } else if (mod) {
@@ -969,7 +982,7 @@
     }
 
     // -------------------------------------------------------------------------
-    // VIEW 0: DASHBOARD 18 KARTU MENU (PERSIS GAMBAR REFERENSI)
+    // VIEW 0: DASHBOARD 19 KARTU MENU
     // -------------------------------------------------------------------------
     function renderDashboardView() {
       const st = state.settings;
@@ -1026,7 +1039,7 @@
                 <i data-lucide="heart-handshake" class="w-4 h-4 text-madrasah-600"></i>
                 Integrasi Kurikulum Madrasah Berbasis Panca Cinta (KMA No. 1305 Tahun 2025)
               </h3>
-              <span class="text-[11px] text-slate-500">Kelas Aktif: <strong>${state.activeClass}</strong> (${totalSiswa} Siswa)</span>
+              <span class="text-[11px] text-slate-500">Kelas Aktif: <strong>${state.activeClass}</strong> (${totalSiswa} Siswa • Terurut A–Z)</span>
             </div>
             <div class="grid grid-cols-2 sm:grid-cols-5 gap-2 text-xs">
               <div class="p-2.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 font-semibold text-center">1. Cinta Allah & Rasul-Nya</div>
@@ -1037,7 +1050,7 @@
             </div>
           </div>
 
-          <!-- 18 Grid Cards Persis Gambar Referensi -->
+          <!-- 19 Grid Cards -->
           <div>
             <div class="flex items-center justify-between mb-3">
               <h3 class="text-sm font-extrabold text-slate-800">Pilih Modul Perangkat Pembelajaran (19 Modul Terkoneksi Termasuk Analisis RPE)</h3>
@@ -1079,7 +1092,7 @@
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-100 pb-4 mb-5">
               <div>
                 <h3 class="text-base font-extrabold text-slate-800">Pengaturan Identitas Madrasah & Penandatangan Dokumen</h3>
-                <p class="text-xs text-slate-500">Perubahan nama/NIP Kepala Madrasah otomatis memperbarui seluruh blok tanda tangan di 18 perangkat ajar.</p>
+                <p class="text-xs text-slate-500">Perubahan nama/NIP Kepala Madrasah otomatis memperbarui seluruh blok tanda tangan di 19 perangkat ajar.</p>
               </div>
               <button onclick="saveSettingsForm()" class="px-4 py-2.5 rounded-xl bg-madrasah-700 hover:bg-madrasah-800 text-white text-xs font-bold flex items-center gap-1.5 shadow-sm self-start">
                 <i data-lucide="save" class="w-4 h-4"></i> Simpan Pengaturan
@@ -1128,7 +1141,7 @@
 
           <!-- Manajemen Daftar Siswa per Kelas -->
           <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm doc-card">
-            ${renderKopSurat(`DAFTAR PESERTA DIDIK KELAS ${state.activeClass}`, `Semester Genap Tahun Pelajaran ${st.tahunPelajaran}`)}
+            ${renderKopSurat(`DAFTAR PESERTA DIDIK KELAS ${state.activeClass}`, `Semester Genap Tahun Pelajaran ${st.tahunPelajaran} • Terurut Sesuai Abjad (A–Z)`)}
             
             <!-- Pilih Kelas & Tambah Siswa (No Print) -->
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4 no-print">
@@ -1158,7 +1171,7 @@
                   <tr>
                     <th class="border border-slate-300 px-3 py-2.5 w-10 text-center">No</th>
                     <th class="border border-slate-300 px-3 py-2.5 w-32 text-left">NISN</th>
-                    <th class="border border-slate-300 px-3 py-2.5 text-left">Nama Peserta Didik</th>
+                    <th class="border border-slate-300 px-3 py-2.5 text-left">Nama Peserta Didik (A–Z)</th>
                     <th class="border border-slate-300 px-3 py-2.5 w-16 text-center">L/P</th>
                     <th class="border border-slate-300 px-3 py-2.5 w-24 text-center no-print">Aksi</th>
                   </tr>
@@ -1228,7 +1241,7 @@
     }
 
     // -------------------------------------------------------------------------
-    // MODUL BARU: ANALISIS PEKAN EFEKTIF (RPE) TERHUBUNG PROTA & PROMES
+    // MODUL 2: ANALISIS PEKAN EFEKTIF (RPE) TERHUBUNG PROTA & PROMES
     // -------------------------------------------------------------------------
     function renderAnalisisRpeView() {
       const rpe = getRpeSummary();
@@ -1238,7 +1251,7 @@
         <div class="space-y-4">
           <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-4 text-xs text-emerald-950 flex flex-col sm:flex-row sm:items-center justify-between gap-3 no-print">
             <div>
-              <strong>Jawaban Pertanyaan #2 (Analisis Pekan Efektif):</strong> Sangat dianjurkan memiliki <strong>Analisis Pekan Efektif (RPE)</strong> sebagai dasar perhitungan jam efektif pada <strong>Prota</strong> dan <strong>Promes</strong> (memperhitungkan pekan efektif KBM, bulan Ramadan/Idul Fitri 1448 H, asesmen STS/SAS, dan pengolahan rapor). Anda dapat mengubah jumlah pekan per bulan di bawah ini dan langsung sinkron ke Prota & Promes.
+              <strong>Analisis Pekan Efektif (RPE):</strong> Dasar perhitungan jam efektif pada <strong>Prota</strong> dan <strong>Promes</strong> (memperhitungkan pekan efektif KBM, bulan Ramadan/Idul Fitri 1448 H, asesmen STS/SAS, dan pengolahan rapor). Perubahan jumlah pekan di bawah ini otomatis tersinkron ke Prota & Promes.
             </div>
             <div class="flex items-center gap-2 shrink-0">
               <button onclick="navigateTo('prota')" class="px-3 py-2 rounded-xl bg-white border border-emerald-300 text-emerald-900 font-bold hover:bg-emerald-100">Lihat Prota</button>
@@ -1431,7 +1444,7 @@
                   <tr>
                     <td class="border border-slate-300 p-2.5 text-center font-bold">7.5.4</td>
                     <td class="border border-slate-300 p-2.5">Peserta didik mampu menulis karangan singkat (<em>kitabah</em>) tentang peralatan belajar yang dimiliki dengan menerapkan <em>Dhamir Muttashil</em> secara tepat.</td>
-                    <td class="border border-slate-300 p-2.5"><strong>Cinta Tanah Air:</strong> Bangga menggunakan produk perlengkapan sekolah karya anak bangsa.</td>
+                    <td class="border border-slate-300 p-2.5"><strong>Cinta Tanah Air:</strong> Bangga menggunakan produk perlengkapan sekolah buatan anak bangsa.</td>
                   </tr>
                 </tbody>
               </table>
@@ -1450,7 +1463,7 @@
       const rpe = getRpeSummary();
       const atpRows = [
         { no: 1, bab: 'Bab 4: المرافق المدرسية', tp: '7.4.1', maharah: 'Istima’ & Mufradat', materi: 'Pertemuan 1–2: Kosakata fasilitas madrasah & kata sifat (كبير، نظيف، جميل، واسع)', jp: '6 JP (2 Pert.)', cinta: 'Cinta Allah & Cinta Lingkungan' },
-        { no: 2, bab: 'Bab 4: المرافق المدرسية', tp: '7.4.2', maharah: 'Kalam (Hiwar)', materi: 'Pertemuan 3: Dialog menanyakan letak dan keadaan fasilitas MTsN 3 Kab. Gorontalo', jp: '3 JP (1 Pert.)', cinta: 'Cinta Diri & Sesama' },
+        { no: 2, bab: 'Bab 4: المرافق المدرسية', tp: '7.4.2', maharah: 'Kalam (Hiwar)', materi: 'Pertemuan 3: Dialog menanyakan letak dan kondisi fasilitas MTsN 3 Kab. Gorontalo', jp: '3 JP (1 Pert.)', cinta: 'Cinta Diri & Sesama' },
         { no: 3, bab: 'Bab 4: المرافق المدرسية', tp: '7.4.3', maharah: 'Qira’ah & Tarkib', materi: 'Pertemuan 4: Teks مرافق مدرستي الجميلة & Kaidah Mubtada-Khabar (Na’at)', jp: '3 JP (1 Pert.)', cinta: 'Cinta Ilmu' },
         { no: 4, bab: 'Bab 4: المرافق المدرسية', tp: '7.4.4', maharah: 'Kitabah & UH 1', materi: 'Pertemuan 5–6: Menulis deskripsi fasilitas madrasah & Asesmen Sumatif Bab 4', jp: '6 JP (2 Pert.)', cinta: 'Cinta Lingkungan' },
         { no: 5, bab: 'Bab 5: الأدوات المدرسية', tp: '7.5.1', maharah: 'Istima’ & Mufradat', materi: 'Pertemuan 7–8: Kosakata peralatan tas sekolah dan perlengkapan ruang kelas', jp: '6 JP (2 Pert.)', cinta: 'Cinta Ilmu' },
@@ -1498,6 +1511,237 @@
           </div>
 
           ${renderSignatureBlock()}
+        </div>
+      `;
+    }
+
+    // -------------------------------------------------------------------------
+    // MODUL 5: PROGRAM TAHUNAN (PROTA) TERHUBUNG RPE
+    // -------------------------------------------------------------------------
+    function renderProtaView() {
+      const rpe = getRpeSummary();
+      const bab4 = MATERI_ARAB.bab4;
+      const bab5 = MATERI_ARAB.bab5;
+      const sisaJpPendukung = Math.max(0, rpe.totalJpEfektif - (bab4.jp + bab5.jp));
+
+      const protaRows = [
+        {
+          sem: 'Ganjil (I)',
+          bab: 'Bab 1 – Bab 3',
+          topik: 'Materi Semester Ganjil (Fase D Kelas VII)',
+          tp: 'TP 7.1 – 7.3',
+          jp: 36,
+          ket: 'Arsip / Tuntas Semester Ganjil 2026/2027'
+        },
+        {
+          sem: 'Genap (II)',
+          bab: bab4.kode,
+          topik: `${bab4.judulArab} (${bab4.judulIndo})`,
+          tp: '7.4.1 s.d. 7.4.4',
+          jp: bab4.jp,
+          ket: '6 Pertemuan efektif (Istima, Kalam, Qira’ah, Tarkib Mubtada-Khabar, Kitabah & UH 1)'
+        },
+        {
+          sem: 'Genap (II)',
+          bab: bab5.kode,
+          topik: `${bab5.judulArab} (${bab5.judulIndo})`,
+          tp: '7.5.1 s.d. 7.5.4',
+          jp: bab5.jp,
+          ket: '6 Pertemuan efektif (Istima, Kalam, Qira’ah, Tarkib Dhamir Muttashil, Kitabah & UH 2)'
+        },
+        {
+          sem: 'Genap (II)',
+          bab: 'Pengayaan & Asesmen',
+          topik: 'Pengayaan Panca Cinta, Remedial, STS & SAS Genap 2027',
+          tp: 'Komprehensif',
+          jp: sisaJpPendukung,
+          ket: `Dihitung otomatis dari RPE (${rpe.pekanEfektif} pekan efektif = ${rpe.totalJpEfektif} JP - 36 JP materi inti)`
+        }
+      ];
+
+      return `
+        <div class="space-y-4">
+          <div class="bg-madrasah-50 border border-madrasah-200 rounded-2xl p-4 text-xs text-madrasah-950 flex flex-wrap items-center justify-between gap-3 no-print">
+            <div>
+              <strong>Terhubung dengan Analisis RPE:</strong> Semester Genap memiliki <strong>${rpe.pekanEfektif} pekan efektif</strong> (${rpe.totalJpEfektif} JP @${rpe.jpPerPertemuan} JP), terdiri dari <strong>36 JP</strong> materi inti Bab 4 & Bab 5 serta <strong>${sisaJpPendukung} JP</strong> alokasi pengayaan/remedial/asesmen.
+            </div>
+            <button onclick="navigateTo('analisis-rpe')" class="px-3 py-1.5 rounded-xl bg-white border border-madrasah-300 font-bold text-madrasah-800 hover:bg-madrasah-100">
+              Ubah Data RPE
+            </button>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-8 shadow-sm doc-card space-y-5 text-xs">
+            ${renderKopSurat('PROGRAM TAHUNAN (PROTA) MATA PELAJARAN BAHASA ARAB', `Kelas VII (Fase D) • Tahun Pelajaran ${state.settings.tahunPelajaran}`)}
+            ${renderIdentitasBox()}
+
+            <div class="overflow-x-auto">
+              <table class="w-full border-collapse border border-slate-300">
+                <thead class="bg-madrasah-800 text-white">
+                  <tr>
+                    <th class="border border-slate-300 p-2.5 w-24 text-center">Semester</th>
+                    <th class="border border-slate-300 p-2.5 w-32 text-left">Bab / Unit</th>
+                    <th class="border border-slate-300 p-2.5 text-left">Materi Pokok & Integrasi Panca Cinta</th>
+                    <th class="border border-slate-300 p-2.5 w-28 text-center">Kode TP</th>
+                    <th class="border border-slate-300 p-2.5 w-24 text-center">Alokasi JP</th>
+                    <th class="border border-slate-300 p-2.5 text-left">Keterangan</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  ${protaRows.map(r => `
+                    <tr class="hover:bg-slate-50">
+                      <td class="border border-slate-300 p-2.5 text-center font-bold">${r.sem}</td>
+                      <td class="border border-slate-300 p-2.5 font-bold text-madrasah-900">${r.bab}</td>
+                      <td class="border border-slate-300 p-2.5 font-semibold">${r.topik}</td>
+                      <td class="border border-slate-300 p-2.5 text-center">${r.tp}</td>
+                      <td class="border border-slate-300 p-2.5 text-center font-extrabold">${r.jp} JP</td>
+                      <td class="border border-slate-300 p-2.5">${r.ket}</td>
+                    </tr>
+                  `).join('')}
+                  <tr class="bg-slate-100 font-extrabold">
+                    <td colspan="4" class="border border-slate-300 p-2.5 text-right">Total Jam Efektif Semester Genap 2027 (Berdasarkan RPE)</td>
+                    <td class="border border-slate-300 p-2.5 text-center text-madrasah-900">${rpe.totalJpEfektif} JP</td>
+                    <td class="border border-slate-300 p-2.5">${rpe.pekanEfektif} Pekan Efektif</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            ${renderSignatureBlock()}
+          </div>
+        </div>
+      `;
+    }
+
+    // -------------------------------------------------------------------------
+    // MODUL 6: PROGRAM SEMESTER (PROMES) GENAP 2027 TERHUBUNG RPE
+    // -------------------------------------------------------------------------
+    function renderPromesView() {
+      const rpe = getRpeSummary();
+      const bulanList = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni'];
+
+      const promesRows = [
+        {
+          no: 1,
+          materi: 'Bab 4: المَرَافِقُ المَدْرَسِيَّةُ — Istima’, Mufradat & Kalam (Pert. 1–3)',
+          tp: '7.4.1 – 7.4.2',
+          jp: 9,
+          cinta: 'Cinta Allah, Cinta Lingkungan & Cinta Diri',
+          distribusi: { Januari: 9, Februari: 0, Maret: 0, April: 0, Mei: 0, Juni: 0 }
+        },
+        {
+          no: 2,
+          materi: 'Bab 4: المَرَافِقُ المَدْرَسِيَّةُ — Qira’ah, Mubtada-Khabar, Kitabah & UH 1 (Pert. 4–6)',
+          tp: '7.4.3 – 7.4.4',
+          jp: 9,
+          cinta: 'Cinta Ilmu & Cinta Lingkungan',
+          distribusi: { Januari: 3, Februari: 6, Maret: 0, April: 0, Mei: 0, Juni: 0 }
+        },
+        {
+          no: 3,
+          materi: 'Sumatif Tengah Semester (STS) Genap & Remedial/Pengayaan Bab 4',
+          tp: '7.4.1 – 7.4.4',
+          jp: 3,
+          cinta: 'Cinta Ilmu',
+          distribusi: { Januari: 0, Februari: 0, Maret: 3, April: 0, Mei: 0, Juni: 0 }
+        },
+        {
+          no: 4,
+          materi: 'Bab 5: الأَدَوَاتُ المَدْرَسِيَّةُ — Istima’, Mufradat & Kalam (Pert. 7–9)',
+          tp: '7.5.1 – 7.5.2',
+          jp: 9,
+          cinta: 'Cinta Ilmu & Cinta Diri/Sesama',
+          distribusi: { Januari: 0, Februari: 0, Maret: 0, April: 9, Mei: 0, Juni: 0 }
+        },
+        {
+          no: 5,
+          materi: 'Bab 5: الأَدَوَاتُ المَدْرَسِيَّةُ — Qira’ah, Dhamir Muttashil, Kitabah & UH 2 (Pert. 10–12)',
+          tp: '7.5.3 – 7.5.4',
+          jp: 9,
+          cinta: 'Cinta Ilmu & Cinta Tanah Air',
+          distribusi: { Januari: 0, Februari: 0, Maret: 0, April: 3, Mei: 6, Juni: 0 }
+        },
+        {
+          no: 6,
+          materi: 'Sumatif Akhir Semester (SAS) Genap, Pengolahan Rapor & Refleksi Panca Cinta',
+          tp: 'Komprehensif',
+          jp: Math.max(0, rpe.totalJpEfektif - 39),
+          cinta: '5 Pilar Panca Cinta',
+          distribusi: { Januari: 0, Februari: 0, Maret: 0, April: 0, Mei: 3, Juni: Math.max(0, rpe.totalJpEfektif - 42) }
+        }
+      ];
+
+      return `
+        <div class="space-y-4">
+          <div class="bg-white p-3.5 rounded-2xl border border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs no-print">
+            <div>
+              <strong>Sinkronisasi Promes & RPE:</strong> Total pekan efektif <strong>${rpe.pekanEfektif} pekan</strong> (${rpe.totalJpEfektif} JP). Angka per bulan pada tabel mengikuti data <code>rpeData</code>.
+            </div>
+            <button onclick="navigateTo('analisis-rpe')" class="px-3 py-1.5 rounded-xl bg-madrasah-700 text-white font-bold hover:bg-madrasah-800">
+              Atur Pekan Efektif (RPE)
+            </button>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-8 shadow-sm doc-card space-y-5 text-xs">
+            ${renderKopSurat('PROGRAM SEMESTER (PROMES) GENAP 2027', `Mata Pelajaran Bahasa Arab Kelas VII • Tahun Pelajaran ${state.settings.tahunPelajaran}`)}
+            ${renderIdentitasBox()}
+
+            <!-- Ringkasan Pekan Efektif per Bulan dari rpeData -->
+            <div class="grid grid-cols-2 sm:grid-cols-6 gap-2">
+              ${bulanList.map(bln => {
+                const d = state.rpeData[bln] || { jumlahPekan: 4, tidakEfektif: 0 };
+                const eff = Math.max(0, (Number(d.jumlahPekan) || 0) - (Number(d.tidakEfektif) || 0));
+                return `
+                  <div class="border border-slate-200 rounded-xl p-2.5 bg-slate-50 text-center">
+                    <div class="font-bold text-slate-700">${bln}</div>
+                    <div class="text-sm font-extrabold text-madrasah-800">${eff} Pekan Efektif</div>
+                    <div class="text-[10px] text-slate-500">${eff * rpe.jpPerPertemuan} JP</div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+
+            <div class="overflow-x-auto">
+              <table class="w-full border-collapse border border-slate-300">
+                <thead class="bg-madrasah-800 text-white">
+                  <tr>
+                    <th rowspan="2" class="border border-slate-300 p-2 w-10 text-center">No</th>
+                    <th rowspan="2" class="border border-slate-300 p-2 text-left">Materi Pokok / Kegiatan Pembelajaran</th>
+                    <th rowspan="2" class="border border-slate-300 p-2 w-24 text-center">TP</th>
+                    <th rowspan="2" class="border border-slate-300 p-2 w-16 text-center">JP</th>
+                    <th colspan="6" class="border border-slate-300 p-1.5 text-center bg-madrasah-700">Distribusi JP (2027)</th>
+                  </tr>
+                  <tr class="bg-slate-700 text-[10px]">
+                    ${bulanList.map(b => `<th class="border border-slate-300 p-1 w-12 text-center">${b.slice(0, 3)}</th>`).join('')}
+                  </tr>
+                </thead>
+                <tbody>
+                  ${promesRows.map(r => `
+                    <tr class="hover:bg-slate-50">
+                      <td class="border border-slate-300 p-2 text-center">${r.no}</td>
+                      <td class="border border-slate-300 p-2 font-semibold">
+                        <div>${r.materi}</div>
+                        <div class="text-[10px] text-madrasah-800 font-medium">Panca Cinta: ${r.cinta}</div>
+                      </td>
+                      <td class="border border-slate-300 p-2 text-center">${r.tp}</td>
+                      <td class="border border-slate-300 p-2 text-center font-bold">${r.jp}</td>
+                      ${bulanList.map(b => `<td class="border border-slate-300 p-2 text-center">${r.distribusi[b] || '-'}</td>`).join('')}
+                    </tr>
+                  `).join('')}
+                  <tr class="bg-slate-100 font-extrabold">
+                    <td colspan="3" class="border border-slate-300 p-2 text-right">Total JP Efektif Semester Genap (${rpe.pekanEfektif} Pekan)</td>
+                    <td class="border border-slate-300 p-2 text-center text-madrasah-900">${rpe.totalJpEfektif}</td>
+                    ${bulanList.map(b => {
+                      const d = state.rpeData[b] || { jumlahPekan: 4, tidakEfektif: 0 };
+                      const eff = Math.max(0, (Number(d.jumlahPekan) || 0) - (Number(d.tidakEfektif) || 0));
+                      return `<td class="border border-slate-300 p-2 text-center">${eff * rpe.jpPerPertemuan}</td>`;
+                    }).join('')}
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            ${renderSignatureBlock()}
+          </div>
         </div>
       `;
     }
@@ -1577,7 +1821,7 @@
     }
 
     // -------------------------------------------------------------------------
-    // MODUL 8: MODUL AJAR / RPP KURIKULUM MERDEKA & PANCA CINTA (6 PERTEMUAN / BAB)
+    // MODUL 8: MODUL AJAR / RPP KURIKULUM MERDEKA & PANCA CINTA
     // -------------------------------------------------------------------------
     function renderModulAjarView() {
       const isBab4 = state.selectedBab === 'bab4';
@@ -1786,7 +2030,6 @@
 
       return `
         <div class="space-y-4">
-          <!-- Panduan & Pilihan 2 Modul Bab (Bab 4 & Bab 5) -->
           <div class="bg-white p-4 rounded-2xl border border-slate-200 space-y-3 no-print">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div>
@@ -1803,7 +2046,6 @@
               </div>
             </div>
 
-            <!-- Filter Langkah Maharah & Terintegrasi -->
             <div class="pt-2.5 border-t border-slate-100">
               <span class="text-[11px] font-bold text-slate-600 block mb-2">2. Filter Tampilan Langkah Pengajaran Maharah (4 Maharah + 2 Terintegrasi):</span>
               <div class="flex flex-wrap gap-1.5">
@@ -1832,13 +2074,11 @@
             </div>
           </div>
 
-          <!-- Printable Document -->
           <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-8 shadow-sm doc-card space-y-5">
             ${renderKopSurat(`MODUL AJAR / RPP KURIKULUM MERDEKA & PANCA CINTA (${bab.kode})`, `${bab.judulIndo} • Berbasis 4 Maharah & 2 Pembelajaran Terintegrasi • Genap 2027`)}
             ${renderIdentitasBox()}
 
             <div class="space-y-4 text-xs leading-relaxed">
-              <!-- I. Informasi Umum -->
               <div class="border border-slate-300 rounded-xl p-4 space-y-2">
                 <h4 class="font-extrabold text-madrasah-900 uppercase border-b border-slate-200 pb-1.5">I. Informasi Umum & Integrasi Panca Cinta (KMA No. 1305 Tahun 2025)</h4>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
@@ -1855,7 +2095,6 @@
                 </div>
               </div>
 
-              <!-- II. Ringkasan Materi Esensial -->
               <div class="border border-slate-300 rounded-xl p-4 space-y-3">
                 <h4 class="font-extrabold text-madrasah-900 uppercase border-b border-slate-200 pb-1.5">II. Ringkasan Materi Esensial (Mufradat, Qira’ah & Tarkib)</h4>
                 
@@ -1891,7 +2130,6 @@
                 </div>
               </div>
 
-              <!-- III. Langkah-Langkah Pengajaran Spesifik Per Maharah & Terintegrasi -->
               <div class="space-y-4">
                 <h4 class="font-extrabold text-madrasah-900 uppercase border-b-2 border-madrasah-700 pb-1.5">
                   III. Langkah-Langkah Pembelajaran Spesifik Per Maharah & Modul Terintegrasi (${bab.kode})
@@ -1936,7 +2174,7 @@
     }
 
     // -------------------------------------------------------------------------
-    // MODUL 8: LKPD (LEMBAR KERJA PESERTA DIDIK)
+    // MODUL 9: LKPD (LEMBAR KERJA PESERTA DIDIK)
     // -------------------------------------------------------------------------
     function renderLkpdView() {
       const isBab4 = state.selectedBab === 'bab4';
@@ -1954,7 +2192,6 @@
           <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-8 shadow-sm doc-card space-y-5 text-xs">
             ${renderKopSurat(`LEMBAR KERJA PESERTA DIDIK (LKPD)`, isBab4 ? 'Bab 4: المَرَافِقُ المَدْرَسِيَّةُ (Fasilitas Sekolah)' : 'Bab 5: الأَدَوَاتُ المَدْرَسِيَّةُ (Peralatan Sekolah)')}
 
-            <!-- Identitas Siswa -->
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 border border-slate-300 rounded-xl p-3.5 bg-slate-50">
               <div><strong>Nama Siswa:</strong> ......................................................</div>
               <div><strong>Kelas:</strong> ${state.activeClass}</div>
@@ -1963,7 +2200,6 @@
             </div>
 
             ${isBab4 ? `
-              <!-- LKPD BAB 4 -->
               <div class="space-y-4">
                 <div>
                   <h4 class="font-extrabold text-madrasah-900 mb-2">التَّدْرِيبُ الأَوَّلُ: صِلْ بَيْنَ الكَلِمَةِ وَمَعْنَاهَا! (Pasangkan Kosakata Arab & Artinya!)</h4>
@@ -2001,7 +2237,6 @@
                 </div>
               </div>
             ` : `
-              <!-- LKPD BAB 5 -->
               <div class="space-y-4">
                 <div>
                   <h4 class="font-extrabold text-madrasah-900 mb-2">التَّدْرِيبُ الأَوَّلُ: صِلْ بَيْنَ الكَلِمَةِ وَمَعْنَاهَا! (Pasangkan Peralatan Sekolah & Artinya!)</h4>
@@ -2048,7 +2283,7 @@
     }
 
     // -------------------------------------------------------------------------
-    // MODUL 9: SOAL HARIAN DAN KUIS (INTERAKTIF & SIAP CETAK)
+    // MODUL 10: SOAL HARIAN DAN KUIS (INTERAKTIF & SIAP CETAK)
     // -------------------------------------------------------------------------
     function renderSoalHarianView() {
       const isBab4 = state.selectedQuizBab === 'bab4';
@@ -2104,7 +2339,6 @@
 
             <div id="quiz-result-box" class="hidden p-4 rounded-xl bg-madrasah-50 border border-madrasah-300 text-madrasah-900 font-bold text-sm"></div>
 
-            <!-- Kunci Jawaban untuk Guru (Print) -->
             <div class="border-t border-dashed border-slate-300 pt-3 text-[11px] text-slate-600">
               <strong>Kunci Jawaban & Pedoman Penskoran:</strong>
               ${questions.map((item, idx) => `${idx + 1}. ${['أ', 'ب', 'ج', 'د'][item.ans]}`).join(' | ')} (Setiap soal benar skor 20 • Nilai Maksimal = 100).
@@ -2132,7 +2366,7 @@
     }
 
     // -------------------------------------------------------------------------
-    // MODUL 10: ASESMEN SUMATIF (RUBRIK 4 MAHARAH SKALA 10 - 100)
+    // MODUL 11: ASESMEN SUMATIF (RUBRIK 4 MAHARAH SKALA 10 - 100)
     // -------------------------------------------------------------------------
     function renderAsesmenSumatifView() {
       return `
@@ -2195,7 +2429,7 @@
     }
 
     // -------------------------------------------------------------------------
-    // MODUL 11: SOAL STS DAN SAS GENAP 2027
+    // MODUL 12: SOAL STS DAN SAS GENAP 2027
     // -------------------------------------------------------------------------
     function renderSoalStsSasView() {
       const isSTS = state.selectedSTSOrSAS === 'sts';
@@ -2244,42 +2478,29 @@
                   <div class="border-b border-slate-200 pb-3">
                     <p class="arabic-text text-base font-bold">٤. أَضَعُ الكِتَابَ وَالدَّفْتَرَ وَالمِقْلَمَةَ فِي ....</p>
                     <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-1 arabic-inline">
-                      <span>أ. السَّبُّورَةِ</span><span>ب. الحَقِيبَةِ</span><span>ج. المِمْحَاةِ</span><span>د. المَلْعَبِ</span>
+                      <span>أ. السَّبُّورَةِ</span><span>ب. الحَقِيبَةِ</span><span>ج. المَمْسَحَةِ</span><span>د. الخَرِيطَةِ</span>
                     </div>
                   </div>
                   <div class="border-b border-slate-200 pb-3">
-                    <p class="arabic-text text-base font-bold">٥. يَا أَحْمَدُ، هَلْ هَذَا .... ؟ نَعَمْ، هَذَا قَلَمِي.</p>
+                    <p class="arabic-text text-base font-bold">٥. يَا فَاطِمَةُ، هَلْ هَذِهِ .... ؟ (مِقْلَمَةٌ + أَنْتِ)</p>
                     <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-1 arabic-inline">
-                      <span>أ. قَلَمُكِ</span><span>ب. قَلَمُهَا</span><span>ج. قَلَمُكَ</span><span>د. قَلَمُهُ</span>
+                      <span>أ. مِقْلَمَتُكَ</span><span>ب. مِقْلَمَتُكِ</span><span>ج. مِقْلَمَتُهُ</span><span>د. مِقْلَمَتِي</span>
                     </div>
                   </div>
-                ` : `
-                  <div class="border-b border-slate-200 pb-3">
-                    <p class="arabic-text text-base font-bold">٤. نَشْتَرِي الأَطْعِمَةَ وَالمَشْرُوبَاتِ فِي ....</p>
-                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-1 arabic-inline">
-                      <span>أ. المَقْصَفِ</span><span>ب. المَسْجِدِ</span><span>ج. المَكْتَبَةِ</span><span>د. الإِدَارَةِ</span>
-                    </div>
-                  </div>
-                  <div class="border-b border-slate-200 pb-3">
-                    <p class="arabic-text text-base font-bold">٥. نَحْنُ نُحَافِظُ عَلَى نَظَافَةِ المَدْرَسَةِ لِأَنَّ النَّظَافَةَ مِنَ ....</p>
-                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-1 arabic-inline">
-                      <span>أ. الإِيمَانِ</span><span>ب. الكَسَلِ</span><span>ج. الغَضَبِ</span><span>د. النَّوْمِ</span>
-                    </div>
-                  </div>
-                `}
+                ` : ''}
               </div>
 
-              <div class="font-bold text-slate-800 bg-slate-100 p-2.5 rounded-lg">
-                ب. أَجِبْ عَنِ الأَسْئِلَةِ الآتِيَةِ إِجَابَةً صَحِيحَةً! (Jawablah pertanyaan berikut dengan benar!)
+              <div class="font-bold text-slate-800 bg-slate-100 p-2.5 rounded-lg mt-4">
+                ب. أَجِبْ عَنِ الأَسْئِلَةِ الآتِيَةِ إِجَابَةً صَحِيحَةً! (Jawablah pertanyaan uraian berikut!)
               </div>
               <div class="space-y-2 arabic-text text-base">
-                <p>١. اُذْكُرْ ثَلَاثَةً مِنَ المَرَافِقِ المَدْرَسِيَّةِ فِي مَدْرَسَتِكَ!</p>
-                <p>٢. تَرْجِمْ إِلَى اللُّغَةِ العَرَبِيَّةِ: "Perpustakaan itu bersih dan luas"</p>
-                <p>٣. ${isSTS ? 'كَيْفَ نُحَافِظُ عَلَى نَظَافَةِ المَسْجِدِ فِي المَدْرَسَةِ؟' : 'اُذْكُرْ أَرْبَعَةً مِنَ الأَدَوَاتِ المَدْرَسِيَّةِ فِي حَقِيبَتِكَ!'}</p>
+                <p>١. اذْكُرْ ثَلَاثَةً مِنَ المَرَافِقِ المَدْرَسِيَّةِ فِي مَدْرَسَتِكَ!</p>
+                <p>٢. رَتِّبْ هَذِهِ الكَلِمَاتِ لِتَكُونَ جُمْلَةً مُفِيدَةً: (نَظِيفَةٌ - المَكْتَبَةُ - وَ - وَاسِعَةٌ)</p>
+                ${!isSTS ? `<p>٣. اُكْتُبْ ثَلَاثَةً مِنَ الأَدَوَاتِ المَدْرَسِيَّةِ فِي حَقِيبَتِكَ مَعَ الضَّمِيرِ المُتَّصِلِ لِلْمُتَكَلِّمِ (ـي)!</p>` : ''}
               </div>
 
-              <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 text-[11px]">
-                <strong>Kunci Jawaban Singkat:</strong> PG: 1. ب | 2. أ | 3. ج | 4. ${isSTS ? 'أ' : 'ب'} | 5. ${isSTS ? 'أ' : 'ج'}.
+              <div class="bg-slate-50 border border-slate-300 rounded-xl p-3 text-[11px]">
+                <strong>Kunci Jawaban Ringkas:</strong> PG: 1. ب | 2. أ | 3. ج ${!isSTS ? '| 4. ب | 5. ب' : ''} • Uraian No. 2: <span class="arabic-inline font-bold">المَكْتَبَةُ وَاسِعَةٌ وَنَظِيفَةٌ</span>.
               </div>
             </div>
 
@@ -2290,7 +2511,7 @@
     }
 
     // -------------------------------------------------------------------------
-    // MODUL 12: DAFTAR NILAI (SKALA 10-100, RUMUS 70% HARIAN/MAHARAH + 30% SUMATIF)
+    // MODUL 13: DAFTAR NILAI INTERAKTIF (SKALA 10-100, BOBOT 70% + 30%)
     // -------------------------------------------------------------------------
     function renderDaftarNilaiView() {
       const students = state.students[state.activeClass] || [];
@@ -2298,22 +2519,19 @@
       return `
         <div class="space-y-4">
           <div class="bg-white p-4 rounded-2xl border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3 no-print">
-            <div>
-              <h3 class="text-sm font-extrabold text-slate-800">Input Nilai Bahasa Arab Kelas ${state.activeClass} (Skala 10 – 100)</h3>
-              <p class="text-xs text-slate-500">Rumus Otomatis: <strong>70%</strong> Rata-rata (4 Maharah + UH) + <strong>30%</strong> Rata-rata (STS + SAS). Ubah angka langsung tersimpan!</p>
+            <div class="text-xs space-y-1">
+              <div class="font-extrabold text-slate-800">Kalkulator Nilai Otomatis (Skala 10–100) • Kelas ${state.activeClass} (Terurut A–Z)</div>
+              <div class="text-slate-500">Rumus: <strong>70% Formatif</strong> (Rata-rata 4 Maharah + UH 1 & UH 2) + <strong>30% Sumatif</strong> (STS & SAS). Ketik nilai lalu tekan Enter/Tab.</div>
             </div>
-            <div class="flex items-center gap-2">
-              <select onchange="changeGlobalClass(this.value)" class="px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold">
-                ${state.classes.map(c => `<option value="${c}" ${c === state.activeClass ? 'selected' : ''}>Kelas ${c}</option>`).join('')}
-              </select>
-              <button onclick="saveState(true)" class="px-4 py-2 rounded-xl bg-madrasah-700 text-white text-xs font-bold flex items-center gap-1.5">
-                <i data-lucide="save" class="w-4 h-4"></i> Simpan Nilai
-              </button>
+            <div class="flex flex-wrap items-center gap-1.5">
+              ${state.classes.map(c => `
+                <button onclick="changeGlobalClass('${c}')" class="px-3 py-1.5 rounded-xl text-xs font-bold border ${c === state.activeClass ? 'bg-madrasah-700 text-white border-madrasah-700' : 'bg-slate-50 text-slate-700 border-slate-200'}">${c}</button>
+              `).join('')}
             </div>
           </div>
 
-          <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm doc-card space-y-4">
-            ${renderKopSurat(`DAFTAR NILAI MATA PELAJARAN BAHASA ARAB KELAS ${state.activeClass}`, `Semester Genap Tahun Pelajaran ${state.settings.tahunPelajaran} • Skala 10 – 100`)}
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm doc-card">
+            ${renderKopSurat(`DAFTAR NILAI HASIL BELAJAR BAHASA ARAB KELAS ${state.activeClass}`, `Skala Penilaian 10 – 100 (Bobot 70% Formatif/Harian + 30% Sumatif) • Genap 2027`)}
             ${renderIdentitasBox()}
 
             <div class="overflow-x-auto">
@@ -2321,18 +2539,18 @@
                 <thead class="bg-madrasah-800 text-white">
                   <tr>
                     <th rowspan="2" class="border border-slate-300 p-2 w-8 text-center">No</th>
-                    <th rowspan="2" class="border border-slate-300 p-2 text-left min-w-[150px]">Nama Peserta Didik</th>
-                    <th colspan="4" class="border border-slate-300 p-1.5 text-center bg-madrasah-700">Nilai 4 Maharah (10-100)</th>
-                    <th colspan="2" class="border border-slate-300 p-1.5 text-center bg-madrasah-700">Ulangan Harian</th>
-                    <th rowspan="2" class="border border-slate-300 p-1.5 w-14 text-center bg-emerald-900">Harian<br>(70%)</th>
+                    <th rowspan="2" class="border border-slate-300 p-2 text-left min-w-[160px]">Nama Peserta Didik (A–Z)</th>
+                    <th colspan="6" class="border border-slate-300 p-1.5 text-center bg-madrasah-700">Nilai Formatif & 4 Maharah (70%)</th>
+                    <th rowspan="2" class="border border-slate-300 p-1.5 w-14 text-center bg-emerald-900">Rata<br>70%</th>
                     <th colspan="2" class="border border-slate-300 p-1.5 text-center bg-amber-700">Sumatif (30%)</th>
+                    <th rowspan="2" class="border border-slate-300 p-1.5 w-14 text-center bg-amber-900">Rata<br>30%</th>
                     <th rowspan="2" class="border border-slate-300 p-1.5 w-16 text-center bg-slate-900">Nilai<br>Akhir</th>
                     <th rowspan="2" class="border border-slate-300 p-1.5 w-12 text-center bg-slate-900">Pred</th>
                   </tr>
                   <tr class="bg-slate-700 text-[10px]">
                     <th class="border border-slate-300 p-1 w-12 text-center">Istima</th>
                     <th class="border border-slate-300 p-1 w-12 text-center">Kalam</th>
-                    <th class="border border-slate-300 p-1 w-12 text-center">Qira'ah</th>
+                    <th class="border border-slate-300 p-1 w-12 text-center">Qiraah</th>
                     <th class="border border-slate-300 p-1 w-12 text-center">Kitabah</th>
                     <th class="border border-slate-300 p-1 w-12 text-center">UH 1</th>
                     <th class="border border-slate-300 p-1 w-12 text-center">UH 2</th>
@@ -2348,14 +2566,20 @@
                       <tr class="hover:bg-slate-50">
                         <td class="border border-slate-300 p-1.5 text-center">${idx + 1}</td>
                         <td class="border border-slate-300 p-1.5 font-semibold text-slate-800">${s.nama}</td>
-                        ${fields.map(f => `
+                        ${fields.slice(0, 6).map(f => `
                           <td class="border border-slate-300 p-1 text-center">
-                            <input type="number" min="10" max="100" value="${s[f]}" onchange="updateStudentGrade(${s.id}, '${f}', this.value)" class="w-11 text-center font-semibold bg-slate-50 border border-slate-200 rounded py-0.5 focus:bg-white focus:border-madrasah-600 focus:outline-none">
+                            <input type="number" min="10" max="100" value="${s[f]}" onchange="updateStudentScore(${s.id}, '${f}', this.value)" class="w-11 text-center font-semibold bg-transparent focus:bg-amber-50 focus:outline-none rounded py-0.5">
                           </td>
                         `).join('')}
                         <td class="border border-slate-300 p-1.5 text-center font-bold bg-emerald-50 text-emerald-900">${g.formatif}</td>
-                        <td class="border border-slate-300 p-1.5 text-center font-extrabold bg-amber-50 text-amber-950 text-xs">${g.nilaiAkhir}</td>
-                        <td class="border border-slate-300 p-1.5 text-center font-bold">${g.predikat}</td>
+                        ${fields.slice(6, 8).map(f => `
+                          <td class="border border-slate-300 p-1 text-center">
+                            <input type="number" min="10" max="100" value="${s[f]}" onchange="updateStudentScore(${s.id}, '${f}', this.value)" class="w-11 text-center font-semibold bg-transparent focus:bg-amber-50 focus:outline-none rounded py-0.5">
+                          </td>
+                        `).join('')}
+                        <td class="border border-slate-300 p-1.5 text-center font-bold bg-amber-50 text-amber-900">${g.sumatif}</td>
+                        <td class="border border-slate-300 p-1.5 text-center font-extrabold text-slate-900 bg-slate-100">${g.nilaiAkhir}</td>
+                        <td class="border border-slate-300 p-1.5 text-center font-extrabold ${g.predikat === 'A' ? 'text-emerald-700' : g.predikat === 'B' ? 'text-blue-700' : 'text-amber-700'}">${g.predikat}</td>
                       </tr>
                     `;
                   }).join('')}
@@ -2369,21 +2593,23 @@
       `;
     }
 
-    function updateStudentGrade(studentId, field, val) {
-      let num = Number(val);
-      if (isNaN(num) || num < 10) num = 10;
-      if (num > 100) num = 100;
+    function updateStudentScore(studentId, field, value) {
+      let val = Number(value);
+      if (isNaN(val)) val = 10;
+      if (val < 10) val = 10;
+      if (val > 100) val = 100;
+
       const list = state.students[state.activeClass] || [];
       const student = list.find(s => s.id === studentId);
       if (student) {
-        student[field] = num;
-        saveState();
+        student[field] = val;
+        saveState(true);
         renderCurrentModule();
       }
     }
 
     // -------------------------------------------------------------------------
-    // MODUL 13: PRESENSI KEHADIRAN SISWA
+    // MODUL 14: PRESENSI KEHADIRAN SISWA
     // -------------------------------------------------------------------------
     function renderPresensiView() {
       const students = state.students[state.activeClass] || [];
@@ -2393,55 +2619,58 @@
         <div class="space-y-4">
           <div class="bg-white p-3.5 rounded-2xl border border-slate-200 flex flex-wrap items-center justify-between gap-3 no-print">
             <div class="flex items-center gap-2">
-              <span class="text-xs font-bold text-slate-600">Bulan:</span>
-              <select onchange="state.selectedPresensiMonth=this.value; renderCurrentModule();" class="px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold">
+              <span class="text-xs font-bold text-slate-600">Bulan Rekap:</span>
+              <select onchange="state.selectedPresensiMonth=this.value; saveState(); renderCurrentModule();" class="px-3 py-1.5 rounded-xl border border-slate-300 text-xs font-bold text-madrasah-800">
                 ${months.map(m => `<option value="${m}" ${m === state.selectedPresensiMonth ? 'selected' : ''}>${m}</option>`).join('')}
               </select>
-              <select onchange="changeGlobalClass(this.value)" class="px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold">
-                ${state.classes.map(c => `<option value="${c}" ${c === state.activeClass ? 'selected' : ''}>Kelas ${c}</option>`).join('')}
-              </select>
             </div>
-            <button onclick="saveState(true)" class="px-4 py-2 rounded-xl bg-madrasah-700 text-white text-xs font-bold">Simpan Rekap Kehadiran</button>
+            <div class="flex flex-wrap gap-1">
+              ${state.classes.map(c => `
+                <button onclick="changeGlobalClass('${c}')" class="px-2.5 py-1.5 rounded-lg text-xs font-bold border ${c === state.activeClass ? 'bg-madrasah-700 text-white' : 'bg-slate-50 text-slate-700'}">${c}</button>
+              `).join('')}
+            </div>
           </div>
 
-          <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-8 shadow-sm doc-card space-y-4 text-xs">
-            ${renderKopSurat(`DAFTAR HADIR & REKAP PRESENSI PESERTA DIDIK KELAS ${state.activeClass}`, `Bulan: ${state.selectedPresensiMonth} • Mata Pelajaran Bahasa Arab`)}
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-8 shadow-sm doc-card">
+            ${renderKopSurat(`REKAPITULASI PRESENSI KEHADIRAN PESERTA DIDIK KELAS ${state.activeClass}`, `Periode: ${state.selectedPresensiMonth} • Mata Pelajaran Bahasa Arab`)}
             ${renderIdentitasBox()}
 
             <div class="overflow-x-auto">
-              <table class="w-full border-collapse border border-slate-300">
+              <table class="w-full text-xs border-collapse border border-slate-300">
                 <thead class="bg-madrasah-800 text-white">
                   <tr>
                     <th class="border border-slate-300 p-2 w-10 text-center">No</th>
-                    <th class="border border-slate-300 p-2 text-left">Nama Peserta Didik</th>
+                    <th class="border border-slate-300 p-2 w-28 text-left">NISN</th>
+                    <th class="border border-slate-300 p-2 text-left">Nama Peserta Didik (A–Z)</th>
                     <th class="border border-slate-300 p-2 w-12 text-center">L/P</th>
-                    <th class="border border-slate-300 p-2 w-20 text-center bg-emerald-700">Hadir (H)</th>
-                    <th class="border border-slate-300 p-2 w-20 text-center bg-blue-700">Sakit (S)</th>
-                    <th class="border border-slate-300 p-2 w-20 text-center bg-amber-700">Izin (I)</th>
-                    <th class="border border-slate-300 p-2 w-20 text-center bg-rose-700">Alpa (A)</th>
-                    <th class="border border-slate-300 p-2 w-24 text-center">Persentase</th>
+                    <th class="border border-slate-300 p-2 w-20 text-center bg-emerald-900">Hadir (H)</th>
+                    <th class="border border-slate-300 p-2 w-20 text-center bg-amber-800">Sakit (S)</th>
+                    <th class="border border-slate-300 p-2 w-20 text-center bg-blue-800">Izin (I)</th>
+                    <th class="border border-slate-300 p-2 w-20 text-center bg-rose-800">Alpa (A)</th>
+                    <th class="border border-slate-300 p-2 w-24 text-center">% Hadir</th>
                   </tr>
                 </thead>
                 <tbody>
                   ${students.map((s, idx) => {
-                    const total = Number(s.hadir) + Number(s.sakit) + Number(s.izin) + Number(s.alpa);
+                    const total = (Number(s.hadir) || 0) + (Number(s.sakit) || 0) + (Number(s.izin) || 0) + (Number(s.alpa) || 0);
                     const pct = total > 0 ? Math.round((Number(s.hadir) / total) * 100) : 100;
                     return `
                       <tr class="hover:bg-slate-50">
                         <td class="border border-slate-300 p-2 text-center">${idx + 1}</td>
+                        <td class="border border-slate-300 p-2 font-mono">${s.nisn}</td>
                         <td class="border border-slate-300 p-2 font-semibold">${s.nama}</td>
                         <td class="border border-slate-300 p-2 text-center">${s.jk}</td>
                         <td class="border border-slate-300 p-1.5 text-center">
-                          <input type="number" min="0" max="50" value="${s.hadir}" onchange="updatePresensi(${s.id}, 'hadir', this.value)" class="w-12 text-center font-bold border border-slate-200 rounded py-0.5">
+                          <input type="number" min="0" value="${s.hadir}" onchange="updatePresensi(${s.id}, 'hadir', this.value)" class="w-12 text-center font-bold text-emerald-800 bg-transparent">
                         </td>
                         <td class="border border-slate-300 p-1.5 text-center">
-                          <input type="number" min="0" max="50" value="${s.sakit}" onchange="updatePresensi(${s.id}, 'sakit', this.value)" class="w-12 text-center border border-slate-200 rounded py-0.5">
+                          <input type="number" min="0" value="${s.sakit}" onchange="updatePresensi(${s.id}, 'sakit', this.value)" class="w-12 text-center font-semibold text-amber-800 bg-transparent">
                         </td>
                         <td class="border border-slate-300 p-1.5 text-center">
-                          <input type="number" min="0" max="50" value="${s.izin}" onchange="updatePresensi(${s.id}, 'izin', this.value)" class="w-12 text-center border border-slate-200 rounded py-0.5">
+                          <input type="number" min="0" value="${s.izin}" onchange="updatePresensi(${s.id}, 'izin', this.value)" class="w-12 text-center font-semibold text-blue-800 bg-transparent">
                         </td>
                         <td class="border border-slate-300 p-1.5 text-center">
-                          <input type="number" min="0" max="50" value="${s.alpa}" onchange="updatePresensi(${s.id}, 'alpa', this.value)" class="w-12 text-center border border-slate-200 rounded py-0.5">
+                          <input type="number" min="0" value="${s.alpa}" onchange="updatePresensi(${s.id}, 'alpa', this.value)" class="w-12 text-center font-semibold text-rose-800 bg-transparent">
                         </td>
                         <td class="border border-slate-300 p-2 text-center font-extrabold ${pct >= 90 ? 'text-emerald-700' : 'text-amber-700'}">${pct}%</td>
                       </tr>
@@ -2457,75 +2686,65 @@
       `;
     }
 
-    function updatePresensi(studentId, field, val) {
+    function updatePresensi(studentId, field, value) {
       const list = state.students[state.activeClass] || [];
-      const s = list.find(st => st.id === studentId);
-      if (s) {
-        s[field] = Math.max(0, Number(val) || 0);
-        saveState();
+      const student = list.find(s => s.id === studentId);
+      if (student) {
+        student[field] = Math.max(0, Number(value) || 0);
+        saveState(true);
         renderCurrentModule();
       }
     }
 
     // -------------------------------------------------------------------------
-    // MODUL 14: JURNAL MENGAJAR HARIAN
+    // MODUL 15: JURNAL MENGAJAR HARIAN GURU
     // -------------------------------------------------------------------------
     function renderJurnalMengajarView() {
       return `
         <div class="space-y-4">
-          <!-- Form Tambah Jurnal (No Print) -->
-          <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm no-print">
-            <h3 class="text-sm font-extrabold text-slate-800 mb-3">Tambah Agenda Jurnal Mengajar Harian</h3>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 text-xs">
+          <div class="bg-white p-4 rounded-2xl border border-slate-200 space-y-3 no-print">
+            <h4 class="text-xs font-extrabold text-slate-800 uppercase">Tambah Entri Jurnal Mengajar Harian</h4>
+            <div class="grid grid-cols-1 sm:grid-cols-4 gap-2.5 text-xs">
               <input type="date" id="jurnal-tgl" value="2027-01-27" class="px-3 py-2 rounded-xl border border-slate-300">
               <select id="jurnal-kelas" class="px-3 py-2 rounded-xl border border-slate-300 font-bold">
                 ${state.classes.map(c => `<option value="${c}" ${c === state.activeClass ? 'selected' : ''}>Kelas ${c}</option>`).join('')}
               </select>
-              <input type="text" id="jurnal-jam" value="1 - 3 (3 JP)" placeholder="Jam Ke-" class="px-3 py-2 rounded-xl border border-slate-300">
-              <select id="jurnal-cinta" class="px-3 py-2 rounded-xl border border-slate-300 font-semibold text-madrasah-800">
-                <option value="Cinta Allah & Rasul-Nya">1. Cinta Allah & Rasul-Nya</option>
-                <option value="Cinta Ilmu">2. Cinta Ilmu</option>
-                <option value="Cinta Lingkungan" selected>3. Cinta Lingkungan</option>
-                <option value="Cinta Diri & Sesama">4. Cinta Diri & Sesama</option>
-                <option value="Cinta Tanah Air">5. Cinta Tanah Air</option>
-              </select>
+              <input type="text" id="jurnal-materi" placeholder="Materi Pokok (Contoh: Bab 4 Qira'ah)" class="sm:col-span-2 px-3 py-2 rounded-xl border border-slate-300">
+              <input type="text" id="jurnal-cinta" placeholder="Nilai Panca Cinta (Contoh: Cinta Lingkungan)" class="px-3 py-2 rounded-xl border border-slate-300">
+              <input type="text" id="jurnal-catatan" placeholder="Catatan / Refleksi Pembelajaran" class="sm:col-span-2 px-3 py-2 rounded-xl border border-slate-300">
               <button onclick="addJournalEntry()" class="px-4 py-2 rounded-xl bg-madrasah-700 hover:bg-madrasah-800 text-white font-bold flex items-center justify-center gap-1.5">
-                <i data-lucide="plus" class="w-4 h-4"></i> Catat Jurnal
+                <i data-lucide="plus-circle" class="w-4 h-4"></i> Simpan Jurnal
               </button>
-              <input type="text" id="jurnal-materi" placeholder="Materi Pokok / TP yang Diajarkan (Contoh: Bab 4 Kitabah)" class="sm:col-span-2 px-3 py-2 rounded-xl border border-slate-300">
-              <input type="text" id="jurnal-catatan" placeholder="Catatan Kejadian / Refleksi Pembelajaran" class="sm:col-span-3 px-3 py-2 rounded-xl border border-slate-300">
             </div>
           </div>
 
-          <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-8 shadow-sm doc-card space-y-4 text-xs">
-            ${renderKopSurat('JURNAL AGENDA MENGAJAR GURU BAHASA ARAB', `Semester Genap Tahun Pelajaran ${state.settings.tahunPelajaran}`)}
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-8 shadow-sm doc-card">
+            ${renderKopSurat('JURNAL AGENDA MENGAJAR GURU MATA PELAJARAN', `Semester Genap Tahun Pelajaran ${state.settings.tahunPelajaran}`)}
             ${renderIdentitasBox()}
 
             <div class="overflow-x-auto">
-              <table class="w-full border-collapse border border-slate-300">
+              <table class="w-full text-xs border-collapse border border-slate-300">
                 <thead class="bg-madrasah-800 text-white">
                   <tr>
-                    <th class="border border-slate-300 p-2 w-10 text-center">No</th>
-                    <th class="border border-slate-300 p-2 w-24 text-center">Tanggal</th>
-                    <th class="border border-slate-300 p-2 w-16 text-center">Kelas</th>
-                    <th class="border border-slate-300 p-2 w-24 text-center">Jam Ke-</th>
-                    <th class="border border-slate-300 p-2 text-left">Materi Pokok / Tujuan Pembelajaran</th>
-                    <th class="border border-slate-300 p-2 w-36 text-left">Panca Cinta</th>
-                    <th class="border border-slate-300 p-2 text-left">Catatan / Refleksi</th>
-                    <th class="border border-slate-300 p-2 w-12 text-center no-print">Hapus</th>
+                    <th class="border border-slate-300 p-2.5 w-10 text-center">No</th>
+                    <th class="border border-slate-300 p-2.5 w-28 text-center">Tanggal</th>
+                    <th class="border border-slate-300 p-2.5 w-16 text-center">Kelas</th>
+                    <th class="border border-slate-300 p-2.5 text-left">Materi Pokok & Kegiatan</th>
+                    <th class="border border-slate-300 p-2.5 w-36 text-left">Panca Cinta</th>
+                    <th class="border border-slate-300 p-2.5 text-left">Catatan / Refleksi Guru</th>
+                    <th class="border border-slate-300 p-2.5 w-14 text-center no-print">Aksi</th>
                   </tr>
                 </thead>
                 <tbody>
                   ${state.journals.map((j, idx) => `
                     <tr class="hover:bg-slate-50">
-                      <td class="border border-slate-300 p-2 text-center">${idx + 1}</td>
-                      <td class="border border-slate-300 p-2 text-center">${j.tanggal}</td>
-                      <td class="border border-slate-300 p-2 text-center font-bold">${j.kelas}</td>
-                      <td class="border border-slate-300 p-2 text-center">${j.jam}</td>
-                      <td class="border border-slate-300 p-2 font-semibold">${j.materi}</td>
-                      <td class="border border-slate-300 p-2 text-madrasah-800 font-medium">${j.pancaCinta}</td>
-                      <td class="border border-slate-300 p-2">${j.catatan}</td>
-                      <td class="border border-slate-300 p-2 text-center no-print">
+                      <td class="border border-slate-300 p-2.5 text-center">${idx + 1}</td>
+                      <td class="border border-slate-300 p-2.5 text-center font-mono">${j.tanggal}</td>
+                      <td class="border border-slate-300 p-2.5 text-center font-bold">${j.kelas}</td>
+                      <td class="border border-slate-300 p-2.5 font-semibold">${j.materi}</td>
+                      <td class="border border-slate-300 p-2.5 text-madrasah-800 font-medium">${j.pancaCinta}</td>
+                      <td class="border border-slate-300 p-2.5">${j.catatan}</td>
+                      <td class="border border-slate-300 p-2.5 text-center no-print">
                         <button onclick="deleteJournal(${j.id})" class="text-rose-600 hover:bg-rose-50 p-1 rounded"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
                       </td>
                     </tr>
@@ -2543,24 +2762,15 @@
     function addJournalEntry() {
       const tanggal = document.getElementById('jurnal-tgl').value;
       const kelas = document.getElementById('jurnal-kelas').value;
-      const jam = document.getElementById('jurnal-jam').value.trim();
-      const pancaCinta = document.getElementById('jurnal-cinta').value;
       const materi = document.getElementById('jurnal-materi').value.trim();
-      const catatan = document.getElementById('jurnal-catatan').value.trim();
+      const pancaCinta = document.getElementById('jurnal-cinta').value.trim() || 'Cinta Ilmu & Lingkungan';
+      const catatan = document.getElementById('jurnal-catatan').value.trim() || 'Pembelajaran berjalan aktif dan kondusif.';
 
       if (!materi) {
-        showToast('Isi materi pokok pembelajaran terlebih dahulu!', 'warning');
+        showToast('Isi materi pembelajaran terlebih dahulu!', 'warning');
         return;
       }
-      state.journals.push({
-        id: Date.now(),
-        tanggal,
-        kelas,
-        jam: jam || '1 - 3 (3 JP)',
-        materi,
-        pancaCinta,
-        catatan: catatan || 'Pembelajaran berjalan kondusif dan interaktif.'
-      });
+      state.journals.push({ id: Date.now(), tanggal, kelas, jam: '3 JP', materi, pancaCinta, catatan });
       saveState(true);
       renderCurrentModule();
     }
@@ -2572,103 +2782,123 @@
     }
 
     // -------------------------------------------------------------------------
-    // MODUL 15: DESKRIPSI RAPOR OTOMATIS (SIAP SALIN KE RDM)
+    // MODUL 16: DESKRIPSI RAPOR OTOMATIS (SIAP SALIN KE RDM KEMENAG)
     // -------------------------------------------------------------------------
     function renderDeskripsiRaporView() {
       const students = state.students[state.activeClass] || [];
 
       return `
-        <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-8 shadow-sm doc-card space-y-5 text-xs">
-          ${renderKopSurat(`DESKRIPSI CAPAIAN KOMPETENSI RAPOR (RDM) KELAS ${state.activeClass}`, `Otomatis Berdasarkan Nilai Tertinggi & Terendah + Integrasi Panca Cinta (KMA 1305/2025)`)}
-          ${renderIdentitasBox()}
-
-          <div class="overflow-x-auto">
-            <table class="w-full border-collapse border border-slate-300">
-              <thead class="bg-madrasah-800 text-white">
-                <tr>
-                  <th class="border border-slate-300 p-2.5 w-10 text-center">No</th>
-                  <th class="border border-slate-300 p-2.5 w-48 text-left">Nama Peserta Didik</th>
-                  <th class="border border-slate-300 p-2.5 w-16 text-center">Nilai</th>
-                  <th class="border border-slate-300 p-2.5 text-left">Deskripsi Capaian Kompetensi (Siap Salin ke RDM)</th>
-                  <th class="border border-slate-300 p-2.5 w-24 text-center no-print">Salin</th>
-                </tr>
-              </thead>
-              <tbody>
-                ${students.map((s, idx) => {
-                  const g = calculateStudentGrades(s);
-                  const desc = generateRaporDescription(s);
-                  return `
-                    <tr class="hover:bg-slate-50">
-                      <td class="border border-slate-300 p-2.5 text-center">${idx + 1}</td>
-                      <td class="border border-slate-300 p-2.5 font-bold text-slate-800">${s.nama}</td>
-                      <td class="border border-slate-300 p-2.5 text-center font-extrabold text-madrasah-800">${g.nilaiAkhir} (${g.predikat})</td>
-                      <td class="border border-slate-300 p-2.5 leading-relaxed">${desc}</td>
-                      <td class="border border-slate-300 p-2.5 text-center no-print">
-                        <button onclick="copyTextToClipboard(\`${desc.replace(/`/g, "'")}\`, 'Deskripsi ${s.nama}')" class="px-2.5 py-1.5 rounded-lg bg-madrasah-50 hover:bg-madrasah-700 text-madrasah-800 hover:text-white border border-madrasah-200 font-semibold transition">
-                          Salin
-                        </button>
-                      </td>
-                    </tr>
-                  `;
-                }).join('')}
-              </tbody>
-            </table>
+        <div class="space-y-4">
+          <div class="bg-indigo-50 border border-indigo-200 rounded-2xl p-4 text-xs text-indigo-950 flex flex-col sm:flex-row sm:items-center justify-between gap-3 no-print">
+            <div>
+              <strong>Generator Deskripsi Capaian Kompetensi RDM Otomatis:</strong> Kalimat deskripsi disusun otomatis dari capaian tertinggi dan terendah pada 4 Maharah serta karakter Panca Cinta. Klik tombol <em>Salin</em> untuk menempel ke aplikasi Rapor Digital Madrasah (RDM).
+            </div>
+            <div class="flex gap-1 shrink-0">
+              ${state.classes.map(c => `
+                <button onclick="changeGlobalClass('${c}')" class="px-2.5 py-1.5 rounded-lg text-xs font-bold border ${c === state.activeClass ? 'bg-indigo-700 text-white' : 'bg-white text-indigo-900'}">${c}</button>
+              `).join('')}
+            </div>
           </div>
 
-          ${renderSignatureBlock()}
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-8 shadow-sm doc-card">
+            ${renderKopSurat(`DESKRIPSI CAPAIAN KOMPETENSI RAPOR (RDM) KELAS ${state.activeClass}`, `Mata Pelajaran Bahasa Arab • Semester Genap 2027`)}
+            ${renderIdentitasBox()}
+
+            <div class="overflow-x-auto">
+              <table class="w-full text-xs border-collapse border border-slate-300">
+                <thead class="bg-madrasah-800 text-white">
+                  <tr>
+                    <th class="border border-slate-300 p-2.5 w-10 text-center">No</th>
+                    <th class="border border-slate-300 p-2.5 w-44 text-left">Nama Peserta Didik (A–Z)</th>
+                    <th class="border border-slate-300 p-2.5 w-16 text-center">Nilai</th>
+                    <th class="border border-slate-300 p-2.5 text-left">Deskripsi Capaian Kompetensi & Panca Cinta</th>
+                    <th class="border border-slate-300 p-2.5 w-20 text-center no-print">Salin</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  ${students.map((s, idx) => {
+                    const g = calculateStudentGrades(s);
+                    const desc = generateRaporDescription(s);
+                    return `
+                      <tr class="hover:bg-slate-50">
+                        <td class="border border-slate-300 p-2.5 text-center">${idx + 1}</td>
+                        <td class="border border-slate-300 p-2.5 font-bold text-slate-800">${s.nama}</td>
+                        <td class="border border-slate-300 p-2.5 text-center font-extrabold text-madrasah-800">${g.nilaiAkhir} (${g.predikat})</td>
+                        <td class="border border-slate-300 p-2.5 leading-relaxed">${desc}</td>
+                        <td class="border border-slate-300 p-2.5 text-center no-print">
+                          <button onclick='copyTextToClipboard(${JSON.stringify(desc)}, "Deskripsi ${s.nama}")' class="px-2.5 py-1.5 rounded-lg bg-madrasah-50 hover:bg-madrasah-700 text-madrasah-800 hover:text-white border border-madrasah-200 font-bold text-[11px] transition">
+                            Salin
+                          </button>
+                        </td>
+                      </tr>
+                    `;
+                  }).join('')}
+                </tbody>
+              </table>
+            </div>
+
+            ${renderSignatureBlock()}
+          </div>
         </div>
       `;
     }
 
     // -------------------------------------------------------------------------
-    // MODUL 16: REKAP NILAI RAPOR (LEGER AKHIR SEMESTER)
+    // MODUL 17: REKAP NILAI RAPOR (LEGER NILAI AKHIR)
     // -------------------------------------------------------------------------
     function renderRekapRaporView() {
       const students = state.students[state.activeClass] || [];
-      const avgClass = students.length > 0
-        ? (students.reduce((acc, s) => acc + calculateStudentGrades(s).nilaiAkhir, 0) / students.length).toFixed(1)
-        : 0;
+      const computed = students.map(s => ({ ...s, ...calculateStudentGrades(s) }));
+      const avgKelas = computed.length > 0 ? (computed.reduce((acc, c) => acc + c.nilaiAkhir, 0) / computed.length).toFixed(1) : 0;
+      const tuntasCount = computed.filter(c => c.ketuntasan === 'Tuntas').length;
 
       return `
         <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-8 shadow-sm doc-card space-y-5 text-xs">
-          ${renderKopSurat(`REKAPITULASI NILAI RAPOR (LEGER) KELAS ${state.activeClass}`, `Mata Pelajaran Bahasa Arab • Semester Genap Tahun Pelajaran ${state.settings.tahunPelajaran}`)}
+          ${renderKopSurat(`LEGER REKAPITULASI NILAI AKHIR RAPOR KELAS ${state.activeClass}`, `Mata Pelajaran Bahasa Arab • Semester Genap Tahun Pelajaran ${state.settings.tahunPelajaran}`)}
           ${renderIdentitasBox()}
+
+          <div class="grid grid-cols-3 gap-3 mb-4">
+            <div class="border border-slate-200 rounded-xl p-3 bg-slate-50">
+              <div class="text-slate-500 text-[11px]">Jumlah Peserta Didik</div>
+              <div class="text-lg font-extrabold text-slate-900">${computed.length} Siswa</div>
+            </div>
+            <div class="border border-slate-200 rounded-xl p-3 bg-emerald-50">
+              <div class="text-emerald-800 text-[11px]">Rata-Rata Nilai Kelas</div>
+              <div class="text-lg font-extrabold text-emerald-900">${avgKelas}</div>
+            </div>
+            <div class="border border-slate-200 rounded-xl p-3 bg-blue-50">
+              <div class="text-blue-800 text-[11px]">Ketuntasan Klasikal (KKM ${state.settings.kkm})</div>
+              <div class="text-lg font-extrabold text-blue-900">${tuntasCount} / ${computed.length} Tuntas</div>
+            </div>
+          </div>
 
           <div class="overflow-x-auto">
             <table class="w-full border-collapse border border-slate-300">
               <thead class="bg-madrasah-800 text-white">
                 <tr>
-                  <th class="border border-slate-300 p-2.5 w-10 text-center">No</th>
-                  <th class="border border-slate-300 p-2.5 w-28 text-left">NISN</th>
-                  <th class="border border-slate-300 p-2.5 text-left">Nama Peserta Didik</th>
-                  <th class="border border-slate-300 p-2.5 w-24 text-center">Formatif (70%)</th>
-                  <th class="border border-slate-300 p-2.5 w-24 text-center">Sumatif (30%)</th>
-                  <th class="border border-slate-300 p-2.5 w-24 text-center bg-slate-900">Nilai Rapor</th>
-                  <th class="border border-slate-300 p-2.5 w-20 text-center">Predikat</th>
-                  <th class="border border-slate-300 p-2.5 w-36 text-center">Keterangan</th>
+                  <th class="border border-slate-300 p-2 w-10 text-center">No</th>
+                  <th class="border border-slate-300 p-2 w-28 text-left">NISN</th>
+                  <th class="border border-slate-300 p-2 text-left">Nama Peserta Didik (A–Z)</th>
+                  <th class="border border-slate-300 p-2 w-24 text-center">Formatif (70%)</th>
+                  <th class="border border-slate-300 p-2 w-24 text-center">Sumatif (30%)</th>
+                  <th class="border border-slate-300 p-2 w-24 text-center bg-slate-900">Nilai Rapor</th>
+                  <th class="border border-slate-300 p-2 w-20 text-center">Predikat</th>
+                  <th class="border border-slate-300 p-2 w-24 text-center">Keterangan</th>
                 </tr>
               </thead>
               <tbody>
-                ${students.map((s, idx) => {
-                  const g = calculateStudentGrades(s);
-                  return `
-                    <tr class="hover:bg-slate-50">
-                      <td class="border border-slate-300 p-2 text-center">${idx + 1}</td>
-                      <td class="border border-slate-300 p-2 font-mono">${s.nisn}</td>
-                      <td class="border border-slate-300 p-2 font-bold text-slate-800">${s.nama}</td>
-                      <td class="border border-slate-300 p-2 text-center">${g.formatif}</td>
-                      <td class="border border-slate-300 p-2 text-center">${g.sumatif}</td>
-                      <td class="border border-slate-300 p-2 text-center font-extrabold text-sm bg-madrasah-50 text-madrasah-900">${g.nilaiAkhir}</td>
-                      <td class="border border-slate-300 p-2 text-center font-bold">${g.predikat}</td>
-                      <td class="border border-slate-300 p-2 text-center font-semibold text-emerald-700">${g.ketuntasan}</td>
-                    </tr>
-                  `;
-                }).join('')}
-                <tr class="bg-slate-100 font-extrabold">
-                  <td colspan="5" class="border border-slate-300 p-2.5 text-right">Rata-Rata Nilai Rapor Kelas ${state.activeClass}</td>
-                  <td class="border border-slate-300 p-2.5 text-center text-madrasah-900">${avgClass}</td>
-                  <td colspan="2" class="border border-slate-300 p-2.5 text-center">KKM Madrasah: ${state.settings.kkm}</td>
-                </tr>
+                ${computed.map((s, idx) => `
+                  <tr class="hover:bg-slate-50">
+                    <td class="border border-slate-300 p-2 text-center">${idx + 1}</td>
+                    <td class="border border-slate-300 p-2 font-mono">${s.nisn}</td>
+                    <td class="border border-slate-300 p-2 font-semibold">${s.nama}</td>
+                    <td class="border border-slate-300 p-2 text-center">${s.formatif}</td>
+                    <td class="border border-slate-300 p-2 text-center">${s.sumatif}</td>
+                    <td class="border border-slate-300 p-2 text-center font-extrabold text-sm bg-slate-50">${s.nilaiAkhir}</td>
+                    <td class="border border-slate-300 p-2 text-center font-bold">${s.predikat}</td>
+                    <td class="border border-slate-300 p-2 text-center font-bold ${s.ketuntasan === 'Tuntas' ? 'text-emerald-700' : 'text-rose-600'}">${s.ketuntasan}</td>
+                  </tr>
+                `).join('')}
               </tbody>
             </table>
           </div>
@@ -2679,62 +2909,40 @@
     }
 
     // -------------------------------------------------------------------------
-    // MODUL 17: PAKET SIAP SUPERVISI AKADEMIK
+    // MODUL 18: PAKET SIAP SUPERVISI AKADEMIK
     // -------------------------------------------------------------------------
     function renderPaketSupervisiView() {
-      const checklistItems = [
-        { item: 'Kalender Pendidikan & Alokasi Waktu Efektif Genap 2027', mod: 'promes' },
-        { item: 'Capaian Pembelajaran (CP) & Tujuan Pembelajaran (TP) Panca Cinta', mod: 'cp-tp' },
-        { item: 'Alur Tujuan Pembelajaran (ATP) Bahasa Arab Fase D', mod: 'atp' },
-        { item: 'Program Tahunan (Prota) Tahun Pelajaran 2026/2027', mod: 'prota' },
-        { item: 'Program Semester (Promes) Genap 2027', mod: 'promes' },
-        { item: 'Silabus Pembelajaran Terintegrasi KMA 1305/2025', mod: 'silabus' },
-        { item: 'Modul Ajar / RPP Bab 4 (المرافق المدرسية) & Bab 5 (الأدوات المدرسية)', mod: 'modul-ajar' },
-        { item: 'Lembar Kerja Peserta Didik (LKPD) Interaktif & Proyek', mod: 'lkpd' },
-        { item: 'Bank Soal Harian (UH 1 & UH 2) beserta Kunci Jawaban', mod: 'soal-harian' },
-        { item: 'Instrumen & Rubrik Asesmen Sumatif 4 Maharah (10-100)', mod: 'asesmen-sumatif' },
-        { item: 'Naskah Soal STS & SAS Genap 2027', mod: 'soal-sts-sas' },
-        { item: 'Daftar Nilai & Pengolahan Otomatis (70% + 30%)', mod: 'daftar-nilai' },
-        { item: 'Daftar Hadir / Presensi Peserta Didik', mod: 'presensi' },
-        { item: 'Jurnal Agenda Mengajar Harian & Refleksi Guru', mod: 'jurnal-mengajar' },
-        { item: 'Rekap Nilai Rapor & Deskripsi RDM', mod: 'rekap-rapor' }
-      ];
-
       return `
         <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-8 shadow-sm doc-card space-y-5 text-xs">
-          ${renderKopSurat('INSTRUMEN KELENGKAPAN ADMINISTRASI GURU (PAKET SIAP SUPERVISI)', `Supervisi Akademik Semester Genap 2027 • ${state.settings.sekolah}`)}
+          ${renderKopSurat('INSTRUMEN & CHECKLIST KELENGKAPAN SUPERVISI AKADEMIK', `Tahun Pelajaran ${state.settings.tahunPelajaran} • Semester Genap (Kurikulum Merdeka & Panca Cinta)`)}
           ${renderIdentitasBox()}
 
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-emerald-50 border border-emerald-200 rounded-xl p-4 no-print">
-            <div>
-              <div class="font-extrabold text-emerald-950 text-sm">Status Kesiapan Supervisi: 100% LENGKAP (15/15 Perangkat)</div>
-              <p class="text-emerald-800">Seluruh dokumen telah terisi otomatis dengan identitas ${state.settings.guruNama} dan Kepala Madrasah ${state.settings.kepalaNama}.</p>
-            </div>
-            <button onclick="window.print()" class="px-4 py-2.5 rounded-xl bg-madrasah-700 hover:bg-madrasah-800 text-white font-bold flex items-center gap-2 shrink-0">
-              <i data-lucide="printer" class="w-4 h-4"></i> Cetak Lembar Supervisi
-            </button>
-          </div>
+          <p class="text-slate-700 leading-relaxed">
+            Seluruh 19 komponen perangkat pembelajaran Bahasa Arab Kelas VII berikut telah disusun dan disahkan oleh Guru Mata Pelajaran (<strong>${state.settings.guruNama}</strong>) dan Kepala Madrasah (<strong>${state.settings.kepalaNama}</strong>) untuk keperluan supervisi akademik pengawas maupun kepala madrasah:
+          </p>
 
           <div class="overflow-x-auto">
             <table class="w-full border-collapse border border-slate-300">
               <thead class="bg-madrasah-800 text-white">
                 <tr>
-                  <th class="border border-slate-300 p-2.5 w-10 text-center">No</th>
-                  <th class="border border-slate-300 p-2.5 text-left">Komponen Administrasi Pembelajaran</th>
-                  <th class="border border-slate-300 p-2.5 w-28 text-center">Status</th>
-                  <th class="border border-slate-300 p-2.5 w-24 text-center">Skor (1-4)</th>
-                  <th class="border border-slate-300 p-2.5 w-28 text-center no-print">Buka File</th>
+                  <th class="border border-slate-300 p-2 w-10 text-center">No</th>
+                  <th class="border border-slate-300 p-2 text-left">Komponen Perangkat Administrasi & Pembelajaran</th>
+                  <th class="border border-slate-300 p-2 w-28 text-center">Status</th>
+                  <th class="border border-slate-300 p-2 w-32 text-center no-print">Tindakan</th>
                 </tr>
               </thead>
               <tbody>
-                ${checklistItems.map((c, idx) => `
+                ${MODULES.map(m => `
                   <tr class="hover:bg-slate-50">
-                    <td class="border border-slate-300 p-2 text-center">${idx + 1}</td>
-                    <td class="border border-slate-300 p-2 font-semibold">${c.item}</td>
-                    <td class="border border-slate-300 p-2 text-center font-bold text-emerald-700">✓ Ada & Sesuai</td>
-                    <td class="border border-slate-300 p-2 text-center font-bold">4 (Sangat Baik)</td>
+                    <td class="border border-slate-300 p-2 text-center font-bold">${m.num}</td>
+                    <td class="border border-slate-300 p-2">
+                      <span class="font-bold text-slate-800">${m.title}</span> — <span class="text-slate-500">${m.subtitle}</span>
+                    </td>
+                    <td class="border border-slate-300 p-2 text-center font-bold text-emerald-700">✓ Lengkap & Siap</td>
                     <td class="border border-slate-300 p-2 text-center no-print">
-                      <button onclick="navigateTo('${c.mod}')" class="text-madrasah-700 hover:underline font-bold">Lihat</button>
+                      <button onclick="navigateTo('${m.id}')" class="px-2.5 py-1 rounded-lg bg-madrasah-50 hover:bg-madrasah-700 text-madrasah-800 hover:text-white border border-madrasah-200 font-semibold">
+                        Buka & Cetak
+                      </button>
                     </td>
                   </tr>
                 `).join('')}
@@ -2742,108 +2950,70 @@
             </table>
           </div>
 
-          <div class="mt-8 pt-4 grid grid-cols-2 gap-8 text-xs text-slate-900 break-inside-avoid">
-            <div class="text-center">
-              <p>Supervisor / Kepala Madrasah,</p>
-              <div class="h-16"></div>
-              <p class="font-bold underline">${state.settings.kepalaNama}</p>
-              <p>NIP. ${state.settings.kepalaNip || '........................................'}</p>
-            </div>
-            <div class="text-center">
-              <p>${state.settings.tempatTanggal}</p>
-              <p>Guru yang Disupervisi,</p>
-              <div class="h-16"></div>
-              <p class="font-bold underline">${state.settings.guruNama}</p>
-              <p>NIP. ${state.settings.guruNip}</p>
-            </div>
-          </div>
+          ${renderSignatureBlock()}
         </div>
       `;
     }
 
     // -------------------------------------------------------------------------
-    // MODUL 18: TEMPLATE ADMINISTRASI KELAS (WALI KELAS 7A)
+    // MODUL 19: TEMPLATE ADMINISTRASI KELAS (WALI KELAS 7A)
     // -------------------------------------------------------------------------
     function renderAdministrasiKelasView() {
       const wk = state.waliKelas7A;
-
       return `
-        <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-8 shadow-sm doc-card space-y-6 text-xs">
-          ${renderKopSurat('PERANGKAT ADMINISTRASI WALI KELAS VII-A', `Berbasis Budaya Panca Cinta Madrasah (KMA No. 1305 Tahun 2025) • Semester Genap 2027`)}
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-8 shadow-sm doc-card space-y-5 text-xs">
+          ${renderKopSurat('ADMINISTRASI WALI KELAS VII-A (MTsN 3 KAB. GORONTALO)', `Semester Genap Tahun Pelajaran ${state.settings.tahunPelajaran} • Pembinaan Karakter Panca Cinta`)}
           ${renderIdentitasBox()}
 
-          <!-- 1. Struktur Organisasi Kelas -->
-          <div>
-            <h4 class="font-extrabold text-madrasah-900 uppercase mb-2">1. Struktur Organisasi Pengurus Kelas VII-A</h4>
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-              <div class="border border-slate-300 rounded-xl p-3 bg-madrasah-50">
-                <div class="text-[11px] text-slate-500">Wali Kelas VII-A</div>
-                <div class="font-bold text-slate-900">${state.settings.guruNama}</div>
-              </div>
-              <div class="border border-slate-300 rounded-xl p-3">
-                <div class="text-[11px] text-slate-500">Ketua Kelas</div>
-                <div class="font-bold text-slate-900">${wk.ketuaKelas}</div>
-              </div>
-              <div class="border border-slate-300 rounded-xl p-3">
-                <div class="text-[11px] text-slate-500">Wakil Ketua Kelas</div>
-                <div class="font-bold text-slate-900">${wk.wakilKetua}</div>
-              </div>
-              <div class="border border-slate-300 rounded-xl p-3">
-                <div class="text-[11px] text-slate-500">Sekretaris</div>
-                <div class="font-bold text-slate-900">${wk.sekretaris}</div>
-              </div>
-              <div class="border border-slate-300 rounded-xl p-3">
-                <div class="text-[11px] text-slate-500">Bendahara</div>
-                <div class="font-bold text-slate-900">${wk.bendahara}</div>
-              </div>
-              <div class="border border-slate-300 rounded-xl p-3">
-                <div class="text-[11px] text-slate-500">Seksi Cinta Lingkungan & Ibadah</div>
-                <div class="font-bold text-slate-900">${wk.seksiKebersihan}</div>
-              </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="border border-slate-300 rounded-xl p-4 space-y-2">
+              <h4 class="font-extrabold text-madrasah-900 uppercase border-b border-slate-200 pb-1.5">A. Struktur Pengurus Kelas VII-A</h4>
+              <table class="w-full">
+                <tr><td class="py-1 font-semibold w-40">Wali Kelas VII-A</td><td>: <strong>${wk.waliKelas}</strong></td></tr>
+                <tr><td class="py-1 font-semibold">Ketua Kelas</td><td>: ${wk.ketuaKelas}</td></tr>
+                <tr><td class="py-1 font-semibold">Wakil Ketua Kelas</td><td>: ${wk.wakilKetua}</td></tr>
+                <tr><td class="py-1 font-semibold">Sekretaris</td><td>: ${wk.sekretaris}</td></tr>
+                <tr><td class="py-1 font-semibold">Bendahara</td><td>: ${wk.bendahara}</td></tr>
+                <tr><td class="py-1 font-semibold">Seksi Kebersihan</td><td>: ${wk.seksiKebersihan}</td></tr>
+                <tr><td class="py-1 font-semibold">Seksi Ibadah & Keagamaan</td><td>: ${wk.seksiIbadah}</td></tr>
+              </table>
+            </div>
+
+            <div class="border border-slate-300 rounded-xl p-4 space-y-2">
+              <h4 class="font-extrabold text-madrasah-900 uppercase border-b border-slate-200 pb-1.5">B. Jadwal Piket Kebersihan (Cinta Lingkungan)</h4>
+              <table class="w-full border-collapse border border-slate-200">
+                ${Object.entries(wk.piket).map(([hari, petugas]) => `
+                  <tr>
+                    <td class="border border-slate-200 p-1.5 font-bold w-24 bg-slate-50">${hari}</td>
+                    <td class="border border-slate-200 p-1.5">${petugas.join(', ')}</td>
+                  </tr>
+                `).join('')}
+              </table>
             </div>
           </div>
 
-          <!-- 2. Jadwal Piket Kebersihan (Cinta Lingkungan) -->
           <div>
-            <h4 class="font-extrabold text-madrasah-900 uppercase mb-2">2. Jadwal Piket Kebersihan Kelas (Implementasi Cinta Lingkungan)</h4>
+            <h4 class="font-extrabold text-madrasah-900 uppercase mb-2">C. Buku Catatan Pembinaan & Konseling Peserta Didik</h4>
             <table class="w-full border-collapse border border-slate-300">
               <thead class="bg-madrasah-800 text-white">
                 <tr>
-                  <th class="border border-slate-300 p-2 w-28 text-left">Hari</th>
-                  <th class="border border-slate-300 p-2 text-left">Petugas Piket Kebersihan & Kerapian</th>
-                  <th class="border border-slate-300 p-2 w-56 text-left">Fokus Tugas (Bahasa Arab)</th>
+                  <th class="border border-slate-300 p-2 w-10 text-center">No</th>
+                  <th class="border border-slate-300 p-2 w-28 text-center">Tanggal</th>
+                  <th class="border border-slate-300 p-2 w-44 text-left">Nama Siswa</th>
+                  <th class="border border-slate-300 p-2 text-left">Permasalahan / Catatan Perilaku</th>
+                  <th class="border border-slate-300 p-2 text-left">Tindak Lanjut Pendekatan Panca Cinta</th>
                 </tr>
               </thead>
               <tbody>
-                ${Object.entries(wk.piket).map(([hari, petugas]) => `
+                ${wk.konseling.map((k, idx) => `
                   <tr>
-                    <td class="border border-slate-300 p-2 font-bold bg-slate-50">${hari}</td>
-                    <td class="border border-slate-300 p-2">${petugas.join(', ')}</td>
-                    <td class="border border-slate-300 p-2"><span class="arabic-inline">تَنْظِيفُ الفَصْلِ وَالسَّبُّورَةِ</span> (Kebersihan Kelas)</td>
+                    <td class="border border-slate-300 p-2 text-center">${idx + 1}</td>
+                    <td class="border border-slate-300 p-2 text-center">${k.tanggal}</td>
+                    <td class="border border-slate-300 p-2 font-bold">${k.siswa}</td>
+                    <td class="border border-slate-300 p-2">${k.kasus}</td>
+                    <td class="border border-slate-300 p-2">${k.tindakLanjut}</td>
                   </tr>
                 `).join('')}
-              </tbody>
-            </table>
-          </div>
-
-          <!-- 3. Inventaris Fasilitas & Peralatan Kelas -->
-          <div>
-            <h4 class="font-extrabold text-madrasah-900 uppercase mb-2">3. Daftar Inventaris Peralatan Kelas VII-A (Bilingual Arab – Indonesia)</h4>
-            <table class="w-full border-collapse border border-slate-300">
-              <thead class="bg-slate-800 text-white">
-                <tr>
-                  <th class="border border-slate-300 p-2 w-10 text-center">No</th>
-                  <th class="border border-slate-300 p-2 text-left">Nama Barang</th>
-                  <th class="border border-slate-300 p-2 text-right">الِاسْمُ بِالعَرَبِيَّةِ</th>
-                  <th class="border border-slate-300 p-2 w-20 text-center">Jumlah</th>
-                  <th class="border border-slate-300 p-2 w-28 text-center">Kondisi</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr><td class="border border-slate-300 p-2 text-center">1</td><td class="border border-slate-300 p-2">Papan Tulis Putih</td><td class="border border-slate-300 p-2 arabic-text font-bold">سَبُّورَةٌ بَيْضَاءُ</td><td class="border border-slate-300 p-2 text-center">1 Buah</td><td class="border border-slate-300 p-2 text-center text-emerald-700 font-bold">Baik</td></tr>
-                <tr><td class="border border-slate-300 p-2 text-center">2</td><td class="border border-slate-300 p-2">Meja & Kursi Siswa</td><td class="border border-slate-300 p-2 arabic-text font-bold">مَكْتَبٌ وَكُرْسِيٌّ</td><td class="border border-slate-300 p-2 text-center">30 Set</td><td class="border border-slate-300 p-2 text-center text-emerald-700 font-bold">Baik</td></tr>
-                <tr><td class="border border-slate-300 p-2 text-center">3</td><td class="border border-slate-300 p-2">Peta Indonesia & Gorontalo</td><td class="border border-slate-300 p-2 arabic-text font-bold">خَرِيطَةٌ</td><td class="border border-slate-300 p-2 text-center">2 Buah</td><td class="border border-slate-300 p-2 text-center text-emerald-700 font-bold">Baik</td></tr>
-                <tr><td class="border border-slate-300 p-2 text-center">4</td><td class="border border-slate-300 p-2">Alat Kebersihan Kelas</td><td class="border border-slate-300 p-2 arabic-text font-bold">أَدَوَاتُ النَّظَافَةِ</td><td class="border border-slate-300 p-2 text-center">1 Set</td><td class="border border-slate-300 p-2 text-center text-emerald-700 font-bold">Baik</td></tr>
               </tbody>
             </table>
           </div>
@@ -2856,12 +3026,14 @@
     // =========================================================================
     // 7. INITIALIZATION
     // =========================================================================
-    window.addEventListener('DOMContentLoaded', () => {
+    function initApp() {
       updateSidebarIdentity();
       renderClassSelector();
       renderSidebar();
       renderCurrentModule();
-    });
+    }
+
+    document.addEventListener('DOMContentLoaded', initApp);
   </script>
 </body>
 </html>
